@@ -13,7 +13,7 @@ window.NG_DATA = {
   },
   "disclaimer": {
    "en": "This reference is educational only. It does not replace advice from a physician, pharmacist or registered dietitian, and it is not a prescription. Do not start, stop or change any medicine or supplement based on this page.",
-   "ar": "هذا المرجع تعليمي فقط، ولا يغني عن استشارة طبيب أو صيدلي أو أخصائي تغذية مسجل، وليس وصفة طبية. لا تبدأ أو توقف أو تغيّر أي دواء أو مكمل اعتمادًا على هذه الصفحة."
+   "ar": "هذا المرجع تعليمي فقط، ولا يغني عن استشارة طبيب أو صيدلي أو أخصائي تغذية مسجل، وليس وصفة طبية. لا تبدأ أو توقف أو تغيّر أي دواء أو مكمل اعتماداً على هذه الصفحة."
   },
   "sourceNote": {
    "en": "Each value and claim is attributed to a named source with its URL and access date, so a figure can be checked when needed.",
@@ -517,7 +517,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -1017,7 +1017,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -1745,7 +1745,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -1809,7 +1809,7 @@ window.NG_DATA = {
    "conflicts": [
     {
      "en": "The official RDA is 15 mcg (600 IU) for adults 19–70, while the Endocrine Society suggests higher intakes for adults at risk of deficiency. These are different scopes (population RDA vs clinical practice); this site reports the official DRI and does not prefer either.",
-     "ar": "الاحتياج الرسمي 15 مكغ (600 وحدة دولية) للبالغين 19–70 سنة، بينما تقترح جمعية الغدد الصماء (Endocrine Society) مدخولًا أعلى للبالغين المعرضين للنقص. النطاقان مختلفان (احتياج سكاني مقابل ممارسة سريرية)؛ يعرض الموقع القيمة الرسمية دون ترجيح."
+     "ar": "الاحتياج الرسمي 15 مكغ (600 وحدة دولية) للبالغين 19–70 سنة، بينما تقترح جمعية الغدد الصماء (Endocrine Society) مدخولاً أعلى للبالغين المعرضين للنقص. النطاقان مختلفان (احتياج سكاني مقابل ممارسة سريرية)؛ يعرض الموقع القيمة الرسمية دون ترجيح."
     }
    ],
    "unverified": [],
@@ -2302,7 +2302,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -2757,7 +2757,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -3073,7 +3073,7 @@ window.NG_DATA = {
    },
    "excess": {
     "en": "No UL. Excess is excreted in urine; rapid intravenous doses can rarely cause anaphylaxis.",
-    "ar": "لا يوجد حد أعلى. يُطرح الفائض في البول، وقد تسبب الجرعات الوريدية السريعة تفاعلًا تحسسيًا نادرًا."
+    "ar": "لا يوجد حد أعلى. يُطرح الفائض في البول، وقد تسبب الجرعات الوريدية السريعة تفاعلاً تحسسياً نادراً."
    },
    "conflicts": [],
    "unverified": [],
@@ -3671,7 +3671,7 @@ window.NG_DATA = {
    "nextReview": "2027-11-17",
    "ulNote": {
     "en": "Synthetic nicotinic acid or niacinamide; flushing is more likely with nicotinic acid.",
-    "ar": "الأشكال الصناعية من حمض النيكوتينيك أو النياسيناميد؛ واحمرار الجلد أكثر احتمالًا مع حمض النيكوتينيك."
+    "ar": "الأشكال الصناعية من حمض النيكوتينيك أو النياسيناميد؛ واحمرار الجلد أكثر احتمالاً مع حمض النيكوتينيك."
    },
    "rda": {
     "en": "16 mg NE (M) / 14 mg NE (F)",
@@ -4058,7 +4058,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -4090,11 +4090,11 @@ window.NG_DATA = {
    "drugs": [],
    "deficiency": {
     "en": "Rare: burning-feet syndrome, fatigue and GI upset, mainly in severe malnutrition.",
-    "ar": "نادر: متلازمة القدمين المحروقتين (burning-feet syndrome) والإرهاق واضطراب الهضم، غالبًا مع سوء التغذية الشديد."
+    "ar": "نادر: متلازمة القدمين المحروقتين (burning-feet syndrome) والإرهاق واضطراب الهضم، غالباً مع سوء التغذية الشديد."
    },
    "excess": {
     "en": "No UL; very high doses may cause mild diarrhoea.",
-    "ar": "لا يوجد حد أعلى؛ قد تسبب الجرعات العالية جدًا إسهالًا خفيفًا."
+    "ar": "لا يوجد حد أعلى؛ قد تسبب الجرعات العالية جداً إسهالاً خفيفاً."
    },
    "conflicts": [],
    "unverified": [],
@@ -4352,7 +4352,7 @@ window.NG_DATA = {
     },
     {
      "en": "High-dose biotin interferes with streptavidin–biotin immunoassays, causing falsely low troponin and skewed thyroid results.",
-     "ar": "تتداخل جرعات البيوتين العالية مع المقايسات المناعية (immunoassays) وتعطي تروبونين منخفضًا زورًا ونتائج درقية مضطربة.",
+     "ar": "تتداخل جرعات البيوتين العالية مع المقايسات المناعية (immunoassays) وتعطي تروبونين منخفضاً زوراً ونتائج درقية مضطربة.",
      "sev": "high",
      "src": "ods-prof",
      "url": "https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional"
@@ -5053,7 +5053,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -5086,7 +5086,7 @@ window.NG_DATA = {
    "drugs": [],
    "deficiency": {
     "en": "Liver and muscle damage; rare, mainly with long-term parenteral nutrition.",
-    "ar": "تلف الكبد والعضلات؛ نادر، وغالبًا مع التغذية الوريدية طويلة الأمد."
+    "ar": "تلف الكبد والعضلات؛ نادر، وغالباً مع التغذية الوريدية طويلة الأمد."
    },
    "excess": {
     "en": "Fishy body odour, sweating, salivation and hypotension. UL 3,500 mg.",
@@ -5495,7 +5495,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -6045,7 +6045,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -6079,7 +6079,7 @@ window.NG_DATA = {
    "drugs": [
     {
      "en": "Zinc supplements can induce copper deficiency.",
-     "ar": "قد تسبب مكملات الزنك نقصًا في النحاس.",
+     "ar": "قد تسبب مكملات الزنك نقصاً في النحاس.",
      "sev": "moderate",
      "src": "ods-prof",
      "url": "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional"
@@ -6503,7 +6503,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -6753,7 +6753,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -6796,7 +6796,7 @@ window.NG_DATA = {
    },
    "excess": {
     "en": "No UL; kidney and liver damage reported with very high doses.",
-    "ar": "لا يوجد حد أعلى؛ سُجّل تلف كلوي وكبدي مع جرعات عالية جدًا."
+    "ar": "لا يوجد حد أعلى؛ سُجّل تلف كلوي وكبدي مع جرعات عالية جداً."
    },
    "conflicts": [],
    "unverified": [],
@@ -7075,7 +7075,7 @@ window.NG_DATA = {
    ],
    "deficiency": {
     "en": "Dental caries; fluoride is not essential but reduces caries risk.",
-    "ar": "تسوس الأسنان؛ الفلوريد ليس مغذيًا أساسيًا لكنه يقلل خطر التسوس."
+    "ar": "تسوس الأسنان؛ الفلوريد ليس مغذياً أساسياً لكنه يقلل خطر التسوس."
    },
    "excess": {
     "en": "Dental fluorosis (mottled enamel) and skeletal fluorosis. UL 10 mg.",
@@ -7506,7 +7506,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -7548,7 +7548,7 @@ window.NG_DATA = {
     },
     {
      "en": "Iodinated contrast media can cause thyroid dysfunction.",
-     "ar": "قد تسبب وسائط التباين المحتوية على اليود اضطرابًا في الغدة الدرقية.",
+     "ar": "قد تسبب وسائط التباين المحتوية على اليود اضطراباً في الغدة الدرقية.",
      "sev": "moderate",
      "src": "ods-prof",
      "url": "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional"
@@ -7965,7 +7965,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -8472,7 +8472,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -9024,7 +9024,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -9497,7 +9497,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -9936,7 +9936,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -10435,7 +10435,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -11201,7 +11201,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -11244,7 +11244,7 @@ window.NG_DATA = {
     },
     {
      "en": "Long-term high-dose zinc causes copper deficiency.",
-     "ar": "تسبب جرعات الزنك العالية طويلة الأمد نقصًا في النحاس.",
+     "ar": "تسبب جرعات الزنك العالية طويلة الأمد نقصاً في النحاس.",
      "sev": "moderate",
      "src": "ods-prof",
      "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional"
@@ -11661,7 +11661,7 @@ window.NG_DATA = {
     },
     "note": {
      "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
-     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثارًا ضارة لدى جميع الأشخاص تقريبًا؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+     "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
     }
    }
   },
@@ -11683,7 +11683,7 @@ window.NG_DATA = {
    },
    "role": {
     "en": "A broad supplement used to fill gaps when diet is restricted, during pregnancy, in older age or when absorption is poor. No single RDA or UL applies to the product as a whole; each nutrient in the formula is measured against its own limit.",
-    "ar": "مكمل شامل يُستخدم لسد الفجوات عندما يكون النظام الغذائي محدودًا، أو أثناء الحمل، أو في الكبر، أو عند سوء الامتصاص. ولا تنطبق على المنتج ككل جرعة موصى بها أو حد أعلى واحد؛ بل يُقاس كل عنصر في التركيبة مقابل حده الخاص."
+    "ar": "مكمل شامل يُستخدم لسد الفجوات عندما يكون النظام الغذائي محدوداً، أو أثناء الحمل، أو في الكبر، أو عند سوء الامتصاص. ولا تنطبق على المنتج ككل جرعة موصى بها أو حد أعلى واحد؛ بل يُقاس كل عنصر في التركيبة مقابل حده الخاص."
    },
    "foods": {
     "en": "Whole-food variety remains the primary foundation.",
@@ -11819,7 +11819,7 @@ window.NG_DATA = {
    "deficiency": null,
    "excess": {
     "en": "Rare reports of liver injury; discontinue immediately if jaundice or dark urine appears. Caution in hormone-sensitive conditions.",
-    "ar": "سُجّلت حالات نادرة لإصابة الكبد؛ أوقفه فورًا عند ظهور اصفرار الجلد أو العينين أو تغيّر لون البول. يُحذر في الحالات الحساسة للهرمونات."
+    "ar": "سُجّلت حالات نادرة لإصابة الكبد؛ أوقفه فوراً عند ظهور اصفرار الجلد أو العينين أو تغيّر لون البول. يُحذر في الحالات الحساسة للهرمونات."
    },
    "conflicts": [],
    "unverified": [],
@@ -11959,7 +11959,7 @@ window.NG_DATA = {
    },
    "role": {
     "en": "Traditionally used for cholesterol and nutrition.",
-    "ar": "يُستخدم تقليديًا لخفض الكوليسترول."
+    "ar": "يُستخدم تقليدياً لخفض الكوليسترول."
    },
    "rda": null,
    "ul": null,
@@ -12229,7 +12229,7 @@ window.NG_DATA = {
    "deficiency": null,
    "excess": {
     "en": "Leaf extracts in high doses are unsafe long-term; fruit is generally safe.",
-    "ar": "ثماره آمنة عمومًا، أما مستخلص الأوراق بجرعات عالية فغير آمن على المدى الطويل."
+    "ar": "ثماره آمنة عموماً، أما مستخلص الأوراق بجرعات عالية فغير آمن على المدى الطويل."
    },
    "conflicts": [],
    "unverified": [],
@@ -12461,7 +12461,7 @@ window.NG_DATA = {
    },
    "role": {
     "en": "Traditionally used for mild sleep, anxiety, and digestive comfort.",
-    "ar": "يُستخدم تقليديًا للاسترخاء والهضم والنوم الخفيف."
+    "ar": "يُستخدم تقليدياً للاسترخاء والهضم والنوم الخفيف."
    },
    "rda": null,
    "ul": null,
@@ -12623,7 +12623,7 @@ window.NG_DATA = {
    "deficiency": null,
    "excess": {
     "en": "Helps prevent bacterial adhesion rather than treating an active UTI. High intakes may raise urinary oxalate.",
-    "ar": "يفيد في منع التصاق البكتيريا، لا في علاج الالتهاب النشط الذي يحتاج مضادًا حيويًا. والإفراط قد يرفع أوكسالات البول."
+    "ar": "يفيد في منع التصاق البكتيريا، لا في علاج الالتهاب النشط الذي يحتاج مضاداً حيوياً. والإفراط قد يرفع أوكسالات البول."
    },
    "conflicts": [],
    "unverified": [],
@@ -12764,7 +12764,7 @@ window.NG_DATA = {
    "deficiency": null,
    "excess": {
     "en": "Raw/unripe berries, leaves, and bark contain cyanogenic glycosides and are toxic; only properly cooked or standardized commercial extracts are safe.",
-    "ar": "الثمار غير الناضجة والأوراق واللحاء تحتوي غليكوسيدات سيانوجينية سامة؛ لا تستخدم إلا المستخلصات التجارية المعالجة أو الثمار المطبوخة جيدًا."
+    "ar": "الثمار غير الناضجة والأوراق واللحاء تحتوي غليكوسيدات سيانوجينية سامة؛ لا تستخدم إلا المستخلصات التجارية المعالجة أو الثمار المطبوخة جيداً."
    },
    "conflicts": [],
    "unverified": [],
@@ -13059,7 +13059,7 @@ window.NG_DATA = {
    },
    "role": {
     "en": "Well-studied for nausea (motion sickness, pregnancy-related, post-op) and mild GI/joint support.",
-    "ar": "من الأعشاب المدروسة جيدًا للغثيان (دوار الحركة، وغثيان الحمل، وبعد الجراحة)، ولدعم الهضم والمفاصل بشكل خفيف."
+    "ar": "من الأعشاب المدروسة جيداً للغثيان (دوار الحركة، وغثيان الحمل، وبعد الجراحة)، ولدعم الهضم والمفاصل بشكل خفيف."
    },
    "rda": null,
    "ul": null,
@@ -13189,7 +13189,7 @@ window.NG_DATA = {
    "deficiency": null,
    "excess": {
     "en": "May cause insomnia, affect blood sugar, and interact with warfarin and stimulants.",
-    "ar": "قد يسبب أرقًا ويتداخل مع الوارفارين وأدوية السكري."
+    "ar": "قد يسبب أرقاً ويتداخل مع الوارفارين وأدوية السكري."
    },
    "conflicts": [],
    "unverified": [],
@@ -13221,7 +13221,7 @@ window.NG_DATA = {
    },
    "role": {
     "en": "Contains berberine; traditionally used for mucosal/GI support.",
-    "ar": "يحوي البربارين، ويُستخدم تقليديًا لدعم الأغشية المخاطية والجهاز الهضمي."
+    "ar": "يحوي البربارين، ويُستخدم تقليدياً لدعم الأغشية المخاطية والجهاز الهضمي."
    },
    "rda": null,
    "ul": null,
@@ -13346,7 +13346,7 @@ window.NG_DATA = {
    "deficiency": null,
    "excess": {
     "en": "Brewed tea is very safe; concentrated green tea extract pills (especially on an empty stomach) have rare reports of liver injury and contain caffeine unless decaffeinated.",
-    "ar": "الشاي المغلي آمن جدًا؛ أما كبسولات المستخلص المركزة، وخاصة على معدة فارغة، فقد ارتبطت بحالات نادرة لإصابة الكبد، وهي تحتوي كافيين ما لم تكن منزوعة الكافيين."
+    "ar": "الشاي المغلي آمن جداً؛ أما كبسولات المستخلص المركزة، وخاصة على معدة فارغة، فقد ارتبطت بحالات نادرة لإصابة الكبد، وهي تحتوي كافيين ما لم تكن منزوعة الكافيين."
    },
    "conflicts": [],
    "unverified": [],
@@ -13518,7 +13518,7 @@ window.NG_DATA = {
    },
    "role": {
     "en": "Traditionally used for short-term anxiety relief.",
-    "ar": "تُستخدم تقليديًا للقلق قصير الأمد."
+    "ar": "تُستخدم تقليدياً للقلق قصير الأمد."
    },
    "rda": null,
    "ul": null,
@@ -13538,7 +13538,7 @@ window.NG_DATA = {
    "deficiency": null,
    "excess": {
     "en": "SAFETY WARNING: Linked to severe, sometimes fatal liver toxicity. Avoid with liver disease, alcohol, or hepatotoxic drugs.",
-    "ar": "تحذير أمان: ارتبطت بحالات تسمم كبدي خطيرة، وبعضها قاتل. تجنبها تمامًا مع أمراض الكبد أو الكحول أو الأدوية السامة للكبد."
+    "ar": "تحذير أمان: ارتبطت بحالات تسمم كبدي خطيرة، وبعضها قاتل. تجنبها تماماً مع أمراض الكبد أو الكحول أو الأدوية السامة للكبد."
    },
    "conflicts": [],
    "unverified": [],
@@ -13689,7 +13689,7 @@ window.NG_DATA = {
    "deficiency": null,
    "excess": {
     "en": "May cause mild GI upset or allergic reactions in people sensitive to ragweed/Asteraceae plants.",
-    "ar": "قد يسبب اضطرابًا معويًا خفيفًا أو حساسية لمن يتحسس من عائلة الأقحوان (النجميات)."
+    "ar": "قد يسبب اضطراباً معوياً خفيفاً أو حساسية لمن يتحسس من عائلة الأقحوان (النجميات)."
    },
    "conflicts": [],
    "unverified": [],
@@ -13809,7 +13809,7 @@ window.NG_DATA = {
    },
    "role": {
     "en": "Traditionally used for mild anxiety and sleep.",
-    "ar": "تُستخدم تقليديًا للتوتر الخفيف والنوم."
+    "ar": "تُستخدم تقليدياً للتوتر الخفيف والنوم."
    },
    "rda": null,
    "ul": null,
@@ -13854,7 +13854,7 @@ window.NG_DATA = {
    },
    "role": {
     "en": "Enteric-coated capsules show benefit for IBS abdominal cramps.",
-    "ar": "الكبسولات المغلفة معويًا تفيد في تقلصات القولون العصبي."
+    "ar": "الكبسولات المغلفة معوياً تفيد في تقلصات القولون العصبي."
    },
    "rda": null,
    "ul": null,
@@ -13867,7 +13867,7 @@ window.NG_DATA = {
    "deficiency": null,
    "excess": {
     "en": "Can worsen acid reflux (GERD) if not enteric-coated.",
-    "ar": "قد يزيد ارتجاع المريء إذا لم يكن مغلفًا معويًا."
+    "ar": "قد يزيد ارتجاع المريء إذا لم يكن مغلفاً معوياً."
    },
    "conflicts": [],
    "unverified": [],
@@ -14015,7 +14015,7 @@ window.NG_DATA = {
    "deficiency": null,
    "excess": {
     "en": "Usually taken in the morning/early afternoon as it can feel mildly stimulating.",
-    "ar": "تُؤخذ صباحًا عادةً لأنها قد تسبب نشاطًا يزعج النوم ليلًا."
+    "ar": "تُؤخذ صباحاً عادةً لأنها قد تسبب نشاطاً يزعج النوم ليلاً."
    },
    "conflicts": [],
    "unverified": [],
@@ -14266,7 +14266,7 @@ window.NG_DATA = {
    "deficiency": null,
    "excess": {
     "en": "HIGH TOXICITY RISK: Can cause severe GI, kidney, bone-density, and fertility side effects unless medically purified.",
-    "ar": "خطورة سمية عالية: قد تسبب أضرارًا شديدة في الجهاز الهضمي والكلى وكثافة العظام والخصوبة، ما لم تُحضَّر طبيًا بشكل منقّى."
+    "ar": "خطورة سمية عالية: قد تسبب أضراراً شديدة في الجهاز الهضمي والكلى وكثافة العظام والخصوبة، ما لم تُحضَّر طبياً بشكل منقّى."
    },
    "conflicts": [],
    "unverified": [],
@@ -14329,7 +14329,7 @@ window.NG_DATA = {
    "deficiency": null,
    "excess": {
     "en": "Low natural absorption; often paired with piperine (black pepper) or lipid forms. High-dose extracts carry rare liver-injury cautions and mild blood-thinning potential.",
-    "ar": "امتصاصه الطبيعي منخفض، لذا يُقرن أحيانًا بالفلفل الأسود (بيبيرين) أو بأشكال دهنية. المستخلصات المركزة تستدعي حذرًا مع مميعات الدم، وسُجّلت معها حالات نادرة لإصابة الكبد."
+    "ar": "امتصاصه الطبيعي منخفض، لذا يُقرن أحياناً بالفلفل الأسود (بيبيرين) أو بأشكال دهنية. المستخلصات المركزة تستدعي حذراً مع مميعات الدم، وسُجّلت معها حالات نادرة لإصابة الكبد."
    },
    "conflicts": [],
    "unverified": [],
@@ -14374,7 +14374,7 @@ window.NG_DATA = {
    "drugs": [
     {
      "en": "Case reports describe dangerous rises in blood pressure and heart rate; the cited page gives no drug-by-drug detail.",
-     "ar": "تصف تقارير حالات ارتفاعًا خطيرًا في ضغط الدم ونبض القلب؛ ولا تقدم الصفحة المستشهد بها تفصيلاً لكل دواء على حدة.",
+     "ar": "تصف تقارير حالات ارتفاعاً خطيراً في ضغط الدم ونبض القلب؛ ولا تقدم الصفحة المستشهد بها تفصيلاً لكل دواء على حدة.",
      "sev": "high",
      "url": "https://www.nccih.nih.gov/health/yohimbe"
     }
