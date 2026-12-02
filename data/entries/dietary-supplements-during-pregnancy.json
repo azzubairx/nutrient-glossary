@@ -1,0 +1,38 @@
+{
+ "category": "Topic",
+ "name": {
+  "en": "Dietary supplements during pregnancy",
+  "ar": "المكملات الغذائية أثناء الحمل"
+ },
+ "aliases": [],
+ "classification": {
+  "en": "Reference topic",
+  "ar": "موضوع مرجعي"
+ },
+ "role": {
+  "en": "Stage-by-stage guidance on folate, iron, iodine, choline, vitamin D, calcium, omega-3s, and ginger.",
+  "ar": "إرشاد مرحلي لحمض الفوليك والحديد واليود والكولين وفيتامين د والكالسيوم وأوميغا-3 والزنجبيل أثناء الحمل."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": null,
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Dietary supplements during pregnancy — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Pregnancy-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

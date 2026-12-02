@@ -1,0 +1,507 @@
+{
+ "category": "Mineral",
+ "name": {
+  "en": "Iron",
+  "ar": "الحديد"
+ },
+ "aliases": [
+  "Ferrous sulfate",
+  "Ferrous bisglycinate",
+  "Heme iron",
+  "حديد"
+ ],
+ "classification": {
+  "en": "Trace mineral",
+  "ar": "معدن نزر (أثري)"
+ },
+ "role": {
+  "en": "Core of hemoglobin & myoglobin for oxygen transport, cellular energy, and cognitive/immune function.",
+  "ar": "أساسي في تكوين الهيموغلوبين لنقل الأكسجين في الدم، وإنتاج الطاقة، والتركيز والمناعة."
+ },
+ "foods": {
+  "en": "Red meat, liver, oysters, lentils, beans, spinach, pumpkin seeds, fortified cereals.",
+  "ar": "اللحوم الحمراء، الكبد، المحار، العدس والفاصوليا، السبانخ، بذور اليقطين، الحبوب المدعمة."
+ },
+ "enhance": {
+  "en": "Vitamin C and meat (heme iron) enhance non-heme iron absorption.",
+  "ar": "يعزز فيتامين سي واللحوم (الحديد الهيمي) امتصاص الحديد غير الهيمي."
+ },
+ "inhibit": {
+  "en": "Phytates, tannins in tea and coffee, calcium and polyphenols reduce absorption.",
+  "ar": "تقلل الفيتات والعفص (tannins) في الشاي والقهوة والكالسيوم والبوليفينولات من الامتصاص."
+ },
+ "drugs": [
+  {
+   "en": "Proton-pump inhibitors and antacids reduce absorption.",
+   "ar": "تقلل مثبطات مضخة البروتون ومضادات الحموضة من الامتصاص.",
+   "sev": "moderate",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional"
+  },
+  {
+   "en": "Tetracyclines/quinolones and levothyroxine chelate iron; separate doses.",
+   "ar": "ترتبط التتراسيكلينات/الكينولونات والليفوثيروكسين بالحديد؛ يُفصل بين الجرعات.",
+   "sev": "high",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional"
+  }
+ ],
+ "deficiency": {
+  "en": "Microcytic anemia, fatigue, pica and impaired cognition.",
+  "ar": "فقر الدم صغير الكريات (microcytic anemia) والإرهاق واشتهاء غير غذائي (pica) وضعف الإدراك."
+ },
+ "excess": {
+  "en": "GI upset, constipation and oxidative stress; UL 45 mg. Risk of overload in haemochromatosis.",
+  "ar": "اضطراب الهضم والإمساك والإجهاد التأكسدي؛ الحد الأعلى 45 ملغ. وخطر التراكم المفرط في داء ترسب الأصبغة الدموية (haemochromatosis)."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Iron — NIH ODS consumer fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Iron-Consumer",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Iron — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17",
+ "rda": {
+  "en": "8 mg (M & F 51+) / 18 mg (F 19–50)",
+  "ar": "8 ملغ (رجال، ونساء فوق 51) / 18 ملغ (نساء 19–50)"
+ },
+ "ul": {
+  "en": "45 mg",
+  "ar": "45 ملغ"
+ },
+ "dri": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "0–6 months",
+     "ar": "0–6 أشهر"
+    },
+    "male": {
+     "en": "0.27 mg*",
+     "ar": "0.27 ملغ*"
+    },
+    "female": {
+     "en": "0.27 mg*",
+     "ar": "0.27 ملغ*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "11 mg",
+     "ar": "11 ملغ"
+    },
+    "female": {
+     "en": "11 mg",
+     "ar": "11 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "7 mg",
+     "ar": "7 ملغ"
+    },
+    "female": {
+     "en": "7 mg",
+     "ar": "7 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "10 mg",
+     "ar": "10 ملغ"
+    },
+    "female": {
+     "en": "10 mg",
+     "ar": "10 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "8 mg",
+     "ar": "8 ملغ"
+    },
+    "female": {
+     "en": "8 mg",
+     "ar": "8 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "11 mg",
+     "ar": "11 ملغ"
+    },
+    "female": {
+     "en": "15 mg",
+     "ar": "15 ملغ"
+    },
+    "pregnancy": {
+     "en": "27 mg",
+     "ar": "27 ملغ"
+    },
+    "lactation": {
+     "en": "10 mg",
+     "ar": "10 ملغ"
+    }
+   },
+   {
+    "age": {
+     "en": "19–50 years",
+     "ar": "19–50 سنة"
+    },
+    "male": {
+     "en": "8 mg",
+     "ar": "8 ملغ"
+    },
+    "female": {
+     "en": "18 mg",
+     "ar": "18 ملغ"
+    },
+    "pregnancy": {
+     "en": "27 mg",
+     "ar": "27 ملغ"
+    },
+    "lactation": {
+     "en": "9 mg",
+     "ar": "9 ملغ"
+    }
+   },
+   {
+    "age": {
+     "en": "51+ years",
+     "ar": "51 سنة فأكثر"
+    },
+    "male": {
+     "en": "8 mg",
+     "ar": "8 ملغ"
+    },
+    "female": {
+     "en": "8 mg",
+     "ar": "8 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   }
+  ],
+  "source": {
+   "label": "Iron — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "Values for every life stage as published by the National Academies and reproduced by NIH ODS. An asterisk (*) marks an Adequate Intake (AI); values without one are RDAs. Pregnancy and lactation columns are shown only where the source reports them.",
+   "ar": "قيم جميع مراحل العمر كما نشرتها الأكاديميات الوطنية وأعاد مكتب المكملات الغذائية نشرها. وتشير العلامة (*) إلى المدخول الكافي (AI)، أما القيم بلا علامة فهي المدخول الموصى به (RDA). وتظهر أعمدة الحمل والإرضاع فقط حيث يوردها المصدر."
+  }
+ },
+ "ulTable": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "0–6 months",
+     "ar": "0–6 أشهر"
+    },
+    "male": {
+     "en": "40 mg",
+     "ar": "40 ملغ"
+    },
+    "female": {
+     "en": "40 mg",
+     "ar": "40 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "40 mg",
+     "ar": "40 ملغ"
+    },
+    "female": {
+     "en": "40 mg",
+     "ar": "40 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "40 mg",
+     "ar": "40 ملغ"
+    },
+    "female": {
+     "en": "40 mg",
+     "ar": "40 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "40 mg",
+     "ar": "40 ملغ"
+    },
+    "female": {
+     "en": "40 mg",
+     "ar": "40 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "40 mg",
+     "ar": "40 ملغ"
+    },
+    "female": {
+     "en": "40 mg",
+     "ar": "40 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "45 mg",
+     "ar": "45 ملغ"
+    },
+    "female": {
+     "en": "45 mg",
+     "ar": "45 ملغ"
+    },
+    "pregnancy": {
+     "en": "45 mg",
+     "ar": "45 ملغ"
+    },
+    "lactation": {
+     "en": "45 mg",
+     "ar": "45 ملغ"
+    }
+   },
+   {
+    "age": {
+     "en": "19–50 years",
+     "ar": "19–50 سنة"
+    },
+    "male": {
+     "en": "45 mg",
+     "ar": "45 ملغ"
+    },
+    "female": {
+     "en": "45 mg",
+     "ar": "45 ملغ"
+    },
+    "pregnancy": {
+     "en": "45 mg",
+     "ar": "45 ملغ"
+    },
+    "lactation": {
+     "en": "45 mg",
+     "ar": "45 ملغ"
+    }
+   },
+   {
+    "age": {
+     "en": "51+ years",
+     "ar": "51 سنة فأكثر"
+    },
+    "male": {
+     "en": "45 mg",
+     "ar": "45 ملغ"
+    },
+    "female": {
+     "en": "45 mg",
+     "ar": "45 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   }
+  ],
+  "source": {
+   "label": "Iron — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Iron-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
+   "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+  }
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Mistletoe",
+  "ar": "الهدال (الدبق)"
+ },
+ "aliases": [
+  "هدال"
+ ],
+ "latin": "Viscum album",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied in Europe as complementary oncology care (injectable).",
+  "ar": "يُدرس في أوروبا كعلاج تكميلي مساند في الأورام، ويُعطى بالحقن تحت إشراف طبي."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "Raw plant/berries are poisonous; injectable preparations require strict medical oversight.",
+  "ar": "النبات النيء سام ولا يُؤخذ إلا تحت إشراف طبي متخصص."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Mistletoe — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/european-mistletoe",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -1,0 +1,52 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Alfalfa",
+  "ar": "البرسيم الحجازي (الفصفصة)"
+ },
+ "aliases": [
+  "فصفصة"
+ ],
+ "latin": "",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Traditionally used for cholesterol and nutrition.",
+  "ar": "يُستخدم تقليدياً لخفض الكوليسترول."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Vitamin K content may reduce warfarin effect.",
+   "ar": "قد يقلل محتوى فيتامين ك من تأثير الوارفارين.",
+   "sev": "moderate",
+   "url": "https://medlineplus.gov/druginfo/herb_All.html",
+   "src": "medlineplus-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Raw sprouts carry bacterial contamination risks; high doses may trigger lupus flares or interact with warfarin (vitamin K content). MedlinePlus no longer hosts a standalone alfalfa monograph, so the link opens its live A–Z herbs index.",
+  "ar": "قد يتداخل مع الوارفارين لاحتوائه على فيتامين ك، ويُحذر لمرضى الذئبة. لم يعد MedlinePlus يستضيف صفحة مستقلة للفصفصة، لذا يفتح الرابط فهرسه الحي للأعشاب."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Alfalfa — MedlinePlus herb index",
+   "url": "https://medlineplus.gov/druginfo/herb_All.html",
+   "accessed": "2026-11-17",
+   "publisher": "MedlinePlus"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

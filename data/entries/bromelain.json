@@ -1,0 +1,53 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Bromelain",
+  "ar": "البروميلين"
+ },
+ "aliases": [
+  "Pineapple enzyme",
+  "بروميلين"
+ ],
+ "latin": "Ananas comosus",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Protein-digesting enzyme from pineapple studied for swelling/sinus inflammation.",
+  "ar": "إنزيم من الأناناس يُدرس لتخفيف التورم والالتهابات."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "May increase bleeding risk with anticoagulants and increase absorption of some antibiotics.",
+   "ar": "قد يزيد خطر النزيف مع مضادات التخثر ويزيد امتصاص بعض المضادات الحيوية.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/bromelain",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "May increase bleeding risk with anticoagulants and increase absorption of certain antibiotics.",
+  "ar": "قد يزيد خطر النزيف مع مميعات الدم، ويزيد امتصاص بعض المضادات الحيوية."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Bromelain — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/bromelain",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -1,0 +1,53 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Grape seed extract",
+  "ar": "مستخلص بذور العنب"
+ },
+ "aliases": [
+  "OPC",
+  "بذور العنب"
+ ],
+ "latin": "Vitis vinifera",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Polyphenol antioxidant studied for venous insufficiency and blood pressure.",
+  "ar": "مضاد أكسدة يُدرس لصحة الأوردة وضغط الدم."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "May enhance the effects of blood-pressure medicines and anticoagulants.",
+   "ar": "قد يعزز تأثير أدوية الضغط ومضادات التخثر.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/grape-seed-extract",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "May enhance effects of blood-pressure or blood-thinning drugs.",
+  "ar": "قد يعزز أثر أدوية الضغط والمميعات."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Grape seed extract — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/grape-seed-extract",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

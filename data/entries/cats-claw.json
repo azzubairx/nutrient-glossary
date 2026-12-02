@@ -1,0 +1,52 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Cat's claw",
+  "ar": "مخلب القط"
+ },
+ "aliases": [
+  "مخلب القط"
+ ],
+ "latin": "Uncaria tomentosa",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Amazonian vine studied for osteoarthritis/rheumatoid inflammation.",
+  "ar": "نبات يُدرس لالتهابات المفاصل."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "May interact with blood-pressure medicines, anticoagulants and immunosuppressants.",
+   "ar": "قد يتداخل مع أدوية الضغط ومضادات التخثر ومثبطات المناعة.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/cats-claw",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "May interact with blood pressure, blood-thinning, and immunosuppressant drugs.",
+  "ar": "قد يتداخل مع أدوية الضغط والمناعة."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Cat's claw — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/cats-claw",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

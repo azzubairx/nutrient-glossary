@@ -1,0 +1,24 @@
+{
+ "title": {
+  "en": "The Nutrient Glossary",
+  "ar": "دليل المغذيات"
+ },
+ "accessed": "2026-11-17",
+ "nextReview": "2027-11-17",
+ "reviewPolicy": {
+  "en": "Values are re-checked against NIH ODS and the National Academies DRI publications on the next review date, with link checks each quarter. If a source is revised sooner, the entry is updated and its verification date changed.",
+  "ar": "تُراجع القيم مقابل منشورات مكتب المكملات الغذائية التابع للمعهد الوطني للصحة والأكاديميات الوطنية في موعد المراجعة التالي، مع فحص الروابط كل ثلاثة أشهر. وإذا صدر تحديث للمصدر قبل ذلك، يُحدَّث المدخل ويتغير تاريخ التحقق."
+ },
+ "disclaimer": {
+  "en": "This reference is educational only. It does not replace advice from a physician, pharmacist or registered dietitian, and it is not a prescription. Do not start, stop or change any medicine or supplement based on this page.",
+  "ar": "هذا المرجع تعليمي فقط، ولا يغني عن استشارة طبيب أو صيدلي أو أخصائي تغذية مسجل، وليس وصفة طبية. لا تبدأ أو توقف أو تغيّر أي دواء أو مكمل اعتماداً على هذه الصفحة."
+ },
+ "sourceNote": {
+  "en": "Each value and claim is attributed to a named source with its URL and access date, so a figure can be checked when needed.",
+  "ar": "كل قيمة وادعاء منسوب إلى مصدر مسمّى مع رابطه وتاريخ الاطلاع، ليُراجع الرقم عند الحاجة."
+ },
+ "conflictNote": {
+  "en": "Where sources disagree, the disagreement is stated in the entry and no side is preferred without evidence.",
+  "ar": "عند اختلاف المصادر يُذكر التعارض في المدخل ولا يُرجَّح طرف دون سند."
+ }
+}

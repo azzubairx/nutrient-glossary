@@ -1,0 +1,54 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Yohimbe",
+  "ar": "اليوهيمبي"
+ },
+ "aliases": [
+  "Pausinystalia yohimbe",
+  "Yohimbine",
+  "يوهيمبي"
+ ],
+ "latin": "",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Promoted for erectile dysfunction and athletic fat loss.",
+  "ar": "يُروج له للقدرة الجنسية وحرق الدهون."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Case reports describe dangerous rises in blood pressure and heart rate; the cited page gives no drug-by-drug detail.",
+   "ar": "تصف تقارير حالات ارتفاعاً خطيراً في ضغط الدم ونبض القلب؛ ولا تقدم الصفحة المستشهد بها تفصيلاً لكل دواء على حدة.",
+   "sev": "high",
+   "url": "https://www.nccih.nih.gov/health/yohimbe",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "SAFETY WARNING: Frequently causes rapid heart rate, high blood pressure, anxiety, and dangerous drug interactions.",
+  "ar": "تحذير: قد يسبب تسارع نبض القلب وارتفاع الضغط والقلق الشديد."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Yohimbe — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/yohimbe",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -1,0 +1,45 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Elderberry",
+  "ar": "البيلسان الأسود"
+ },
+ "aliases": [
+  "Sambucus nigra",
+  "بيلسان"
+ ],
+ "latin": "Sambucus nigra",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied for early upper-respiratory viral symptoms.",
+  "ar": "يُدرس لأعراض الجهاز التنفسي العلوي المبكرة."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "Raw/unripe berries, leaves, and bark contain cyanogenic glycosides and are toxic; only properly cooked or standardized commercial extracts are safe.",
+  "ar": "الثمار غير الناضجة والأوراق واللحاء تحتوي غليكوسيدات سيانوجينية سامة؛ لا تستخدم إلا المستخلصات التجارية المعالجة أو الثمار المطبوخة جيداً."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Elderberry — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/elderberry",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -1,0 +1,47 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Milk thistle",
+  "ar": "شوك الحليب (السليمارين)"
+ },
+ "aliases": [
+  "Silybum marianum",
+  "Silymarin",
+  "شوك الحليب",
+  "سليمارين"
+ ],
+ "latin": "Silybum marianum",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied for liver antioxidant support; clinical evidence for liver disease remains mixed.",
+  "ar": "يُدرس لدعم مضادات الأكسدة في الكبد، مع تباين الأدلة السريرية."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "May cause mild GI upset or allergic reactions in people sensitive to ragweed/Asteraceae plants.",
+  "ar": "قد يسبب اضطراباً معوياً خفيفاً أو حساسية لمن يتحسس من عائلة الأقحوان (النجميات)."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Milk thistle — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/milk-thistle",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -1,0 +1,52 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Hawthorn",
+  "ar": "الزعرور البري"
+ },
+ "aliases": [
+  "زعرور"
+ ],
+ "latin": "Crataegus spp.",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied for mild chronic heart failure support alongside standard care.",
+  "ar": "يُدرس لدعم قصور القلب المزمن الخفيف إلى جانب العلاج القياسي."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Interacts with digoxin and blood-pressure medicines; use only under cardiologist supervision.",
+   "ar": "يتداخل مع الديجوكسين وأدوية الضغط؛ لا يُستخدم إلا بإشراف طبيب قلب.",
+   "sev": "high",
+   "url": "https://www.nccih.nih.gov/health/hawthorn",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "NEVER use for heart conditions without cardiologist supervision; interacts with digoxin and blood pressure meds.",
+  "ar": "لا يُستخدم لأمراض القلب إلا بإشراف طبيب؛ يتداخل مع الديجوكسين وأدوية الضغط."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Hawthorn — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/hawthorn",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

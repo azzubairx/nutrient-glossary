@@ -1,0 +1,44 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Butterbur",
+  "ar": "البوتيربور (الأرام)"
+ },
+ "aliases": [
+  "Petasites hybridus"
+ ],
+ "latin": "Petasites hybridus",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied for migraine prevention and allergic rhinitis.",
+  "ar": "يُدرس للوقاية من الشقيقة وحساسية الأنف."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "Use ONLY products certified free of pyrrolizidine alkaloids (PA-free): these alkaloids can cause severe liver damage.",
+  "ar": "استخدم فقط المنتجات الموثقة بخلوها من قلويدات البيروليزيدين (PA-free) السامة للكبد."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Butterbur — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/butterbur",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

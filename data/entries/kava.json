@@ -1,0 +1,59 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Kava",
+  "ar": "الكافا"
+ },
+ "aliases": [
+  "Piper methysticum",
+  "كافا"
+ ],
+ "latin": "Piper methysticum",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Traditionally used for short-term anxiety relief.",
+  "ar": "تُستخدم تقليدياً للقلق قصير الأمد."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Avoid with alcohol and with medicines that can injure the liver; the ODS safety notice links kava to severe hepatotoxicity.",
+   "ar": "تُتجنب مع الكحول والأدوية التي قد تضر الكبد؛ ويربط تنبيه السلامة الصادر عن مكتب المكملات الغذائية الكافا بتسمم كبدي شديد.",
+   "sev": "high",
+   "url": "https://www.nccih.nih.gov/health/kava",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "SAFETY WARNING: Linked to severe, sometimes fatal liver toxicity. Avoid with liver disease, alcohol, or hepatotoxic drugs.",
+  "ar": "تحذير أمان: ارتبطت بحالات تسمم كبدي خطيرة، وبعضها قاتل. تجنبها تماماً مع أمراض الكبد أو الكحول أو الأدوية السامة للكبد."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Kava — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/kava",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  },
+  {
+   "label": "Kava — NIH ODS safety note",
+   "url": "https://ods.od.nih.gov/Health_Information/kava.aspx",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -11,19 +11,25 @@
 <meta property="og:description" content="Evidence-based RDA/AI values, upper limits, food sources, absorption tips and drug interactions, with direct links to NIH ODS, NCCIH and MedlinePlus.">
 <meta property="og:locale" content="en_GB">
 <meta property="og:locale:alternate" content="ar_AR">
-<meta name="twitter:card" content="summary">
+<meta property="og:url" content="https://azzubair.ly/nutrient-glossary/">
+<meta property="og:image" content="https://azzubair.ly/nutrient-glossary/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="The Nutrient Glossary — an independent bilingual reference for vitamins, minerals and herbs">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Nutrient Glossary — Independent Vitamins, Minerals &amp; Herbs Reference">
+<meta name="twitter:description" content="Evidence-based RDA/AI values, upper limits, food sources, absorption tips and drug interactions, with direct links to NIH ODS, NCCIH and MedlinePlus.">
+<meta name="twitter:image" content="https://azzubair.ly/nutrient-glossary/og-image.png">
 <title>The Nutrient Glossary — Independent Vitamins, Minerals &amp; Herbs Reference</title>
+<link rel="canonical" href="https://azzubair.ly/nutrient-glossary/">
+<link rel="alternate" hreflang="en" href="https://azzubair.ly/nutrient-glossary/">
+<link rel="alternate" hreflang="ar" href="https://azzubair.ly/nutrient-glossary/?lang=ar">
+<link rel="alternate" hreflang="x-default" href="https://azzubair.ly/nutrient-glossary/">
+<link rel="manifest" href="manifest.json">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2324453a'/%3E%3Ctext x='50' y='68' font-size='54' text-anchor='middle' fill='%23eadfc4' font-family='Georgia,serif'%3EN%3C/text%3E%3C/svg%3E">
 <link rel="author" href="https://azzubair.ly">
 <meta name="author" content="Azzubair">
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-N8294W9LHR"></script>
-<script>
-window.dataLayer = window.dataLayer || [];
-function gtag(){dataLayer.push(arguments);}
-gtag('js', new Date());
-gtag('config', 'G-N8294W9LHR');
-</script>
+<script src="consent.js" defer></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -79,7 +85,7 @@ gtag('config', 'G-N8294W9LHR');
     --font-display:'Thmanyah Serif Display',Georgia,serif;
     --cream:#faf6ef; --cream-2:#f3ede1; --card:#ffffff; --elevated:#ffffff;
     --ink:#20281f; --muted:#636b5f; --line:#e6ddc9;
-    --forest:#24453a; --forest-2:#2f5c4c; --gold:#b68a46; --gold-ink:#8f6428; --gold-soft:#eadfc4;
+    --forest:#24453a; --forest-2:#2f5c4c; --gold:#b68a46; --gold-ink:#8a5f24; --gold-soft:#eadfc4;
     --sage:#8aa78f; --danger:#9d3333; --danger-bg:#fbeaea; --danger-line:#efc7c7;
     --ok:#245a3d; --ok-bg:#e7f3ec; --ok-line:#bddcc9;
     --warn:#8f5d14; --warn-bg:#fbf1e1; --warn-line:#e9d2a2;
@@ -515,6 +521,12 @@ gtag('config', 'G-N8294W9LHR');
   .sev.high { background:var(--danger-bg); border:1px solid var(--danger-line); color:var(--danger); }
   .sev.moderate { background:var(--warn-bg); border:1px solid var(--warn-line); color:var(--warn); }
   .sev.info { background:var(--ok-bg); border:1px solid var(--ok-line); color:var(--ok); }
+  .drug-src { display:inline-block; margin-inline-start:5px; font-size:.72rem; color:var(--muted); }
+  .linklike {
+    background:none; border:0; padding:0; font:inherit; color:var(--forest-2);
+    text-decoration:underline; text-underline-offset:2px; cursor:pointer;
+  }
+  .linklike:hover { color:var(--gold-ink); }
 
   /* ---------- Back to top & Footer ---------- */
   #toTop {
@@ -536,11 +548,15 @@ gtag('config', 'G-N8294W9LHR');
   .foot-brand { font-family:var(--font-display); font-size:1.02rem; font-weight:600; color:var(--forest); margin-bottom:6px; }
   [dir="rtl"] .foot-brand { font-family:var(--font-ar); }
   .foot-about p { margin:0; line-height:1.75; }
-  footer h4 {
+  footer h2 {
     margin:0 0 8px; font-size:.72rem; letter-spacing:.1em; text-transform:uppercase;
     color:var(--ink); font-family:inherit; font-weight:700;
   }
-  [dir="rtl"] footer h4 { letter-spacing:0; font-size:.8rem; }
+  [dir="rtl"] footer h2 { letter-spacing:0; font-size:.8rem; }
+  .sr-only {
+    position:absolute; width:1px; height:1px; padding:0; margin:-1px;
+    overflow:hidden; clip:rect(0 0 0 0); white-space:nowrap; border:0;
+  }
   .foot-links { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:6px; }
   .foot-policy { gap:8px; }
   .foot-policy li { line-height:1.6; font-size:.79rem; }
@@ -792,7 +808,7 @@ gtag('config', 'G-N8294W9LHR');
       <p id="footAbout"></p>
     </div>
     <div>
-      <h4 id="footSourcesTitle"></h4>
+      <h2 id="footSourcesTitle"></h2>
       <ul class="foot-links">
         <li><a id="lnkOds" href="https://ods.od.nih.gov/" target="_blank" rel="noopener">NIH Office of Dietary Supplements</a></li>
         <li><a id="lnkNccih" href="https://www.nccih.nih.gov/" target="_blank" rel="noopener">NIH NCCIH</a></li>
@@ -801,7 +817,7 @@ gtag('config', 'G-N8294W9LHR');
       </ul>
     </div>
     <div>
-      <h4 id="footPolicyTitle"></h4>
+      <h2 id="footPolicyTitle"></h2>
       <ul class="foot-links foot-policy" id="footPolicy"></ul>
     </div>
   </div>
@@ -929,6 +945,8 @@ const UI = {
       ],
       creditLabel: 'Designed & maintained by',
       rights: 'Educational use only · Not medical advice',
+      privacy: 'Privacy & cookies',
+      cookieSettings: 'Cookie settings',
       sourceLinks: ['NIH Office of Dietary Supplements', 'NIH NCCIH', 'MedlinePlus', 'NIH Dietary Supplement Label Database']
     },
     verifyNotice: '<strong>Where the numbers come from.</strong> Every nutrient figure links to an NIH ODS fact sheet, and every herb page to NCCIH or MedlinePlus. Links were checked on <strong>17 November 2026</strong>. Values follow the National Academies Dietary Reference Intakes for each life stage; for pregnancy, children and clinical care, the linked fact sheet is the reference.',
@@ -1101,6 +1119,8 @@ const UI = {
       ],
       creditLabel: 'تصميم وتطوير',
       rights: 'للاستخدام التثقيفي فقط · ليس نصيحة طبية',
+      privacy: 'الخصوصية وملفات التعريف',
+      cookieSettings: 'إعدادات ملفات التعريف',
       sourceLinks: ['مكتب المكملات الغذائية NIH ODS', 'المركز الوطني للصحة التكميلية NCCIH', 'MedlinePlus', 'قاعدة ملصقات المكملات NIH DSLD']
     },
     verifyNotice: '<strong>من أين تأتي الأرقام.</strong> كل قيمة غذائية مرتبطة بصحيفة من مكتب المكملات الغذائية (NIH ODS)، وكل صفحة عشب بمصدر من NCCIH أو MedlinePlus. فُحصت الروابط في <strong>17 نوفمبر 2026</strong>. وتتبع القيم جداول المدخول المرجعي للأكاديميات الوطنية لكل مرحلة عمرية؛ وعند الحمل أو الأطفال أو الرعاية السريرية تبقى النشرة المرتبطة هي المرجع.',
@@ -2028,6 +2048,33 @@ const ENTRIES = DATA.map(([name, cat, latin, source, links]) => {
 });
 const ENTRY_MAP = Object.fromEntries(ENTRIES.map(e => [e.name, e]));
 
+/* Shareable entry anchors. The slug function must match scripts/build-data.js. */
+const SITE_BASE = "https://azzubair.ly/nutrient-glossary/";
+const slugify = s => String(s)
+  .toLowerCase()
+  .normalize("NFKD")
+  .replace(/[\u0300-\u036f]/g, "")
+  .replace(/['\u2019\u2018]/g, "")
+  .replace(/&/g, " and ")
+  .replace(/[^a-z0-9]+/g, "-")
+  .replace(/^-+|-+$/g, "");
+const SLUG_BY_NAME = new Map(Object.keys(NG_ENTRIES).map(name => [name, slugify(name)]));
+const NAME_BY_SLUG = new Map([...SLUG_BY_NAME].map(([name, slug]) => [slug, name]));
+let baseMeta = { title: "", description: "" };
+
+function entryNameFromHash(){
+  try {
+    const slug = decodeURIComponent(location.hash.replace(/^#/, ""));
+    return NAME_BY_SLUG.get(slug) || null;
+  } catch(e) {
+    return null;
+  }
+}
+
+function languageUrl(l = lang){
+  return l === "ar" ? `${SITE_BASE}?lang=ar` : SITE_BASE;
+}
+
 function savePrefs(){
   localStorage.setItem("ng_lang", lang);
   localStorage.setItem("ng_theme", theme);
@@ -2152,18 +2199,23 @@ function applyLanguage(){
 
   $("skipLink").textContent = t.skip;
   document.title = t.docTitle;
+  baseMeta = { title: t.docTitle, description: t.metaDesc };
   document.querySelector('meta[name="description"]').setAttribute("content", t.metaDesc);
   document.querySelector('meta[property="og:title"]').setAttribute("content", t.docTitle);
   document.querySelector('meta[property="og:description"]').setAttribute("content", t.metaDesc);
+  document.querySelector('meta[property="og:url"]').setAttribute("content", languageUrl());
   document.querySelector('meta[property="og:locale"]').setAttribute("content", lang === "ar" ? "ar_AR" : "en_GB");
   document.querySelector('meta[property="og:locale:alternate"]').setAttribute("content", lang === "ar" ? "en_GB" : "ar_AR");
+  document.querySelector('meta[name="twitter:title"]').setAttribute("content", t.docTitle);
+  document.querySelector('meta[name="twitter:description"]').setAttribute("content", t.metaDesc);
+  document.querySelector('link[rel="canonical"]').setAttribute("href", languageUrl());
   $("brandTitle").innerHTML = t.brand;
   applyTabLabels();
   $("langBtn").textContent = t.langBtn;
   $("themeBtn").setAttribute("title", t.a11y.toggleTheme);
   $("themeBtn").setAttribute("aria-label", t.a11y.toggleTheme);
   $("langBtn").setAttribute("title", t.a11y.switchLang);
-  $("langBtn").setAttribute("aria-label", t.a11y.switchLang);
+  $("langBtn").setAttribute("aria-label", `${t.langBtn} — ${t.a11y.switchLang}`);
   $("filter").setAttribute("aria-label", t.a11y.search);
   $("clearSearch").setAttribute("aria-label", t.a11y.clearSearch);
   $("category").setAttribute("aria-label", t.a11y.category);
@@ -2239,7 +2291,10 @@ function applyLanguage(){
   $("footAbout").textContent = t.foot.about;
   $("footSourcesTitle").textContent = t.foot.sourcesTitle;
   $("footPolicyTitle").textContent = t.foot.policyTitle;
-  $("footPolicy").innerHTML = t.foot.policy.map(x => `<li>${esc(x)}</li>`).join("");
+  $("footPolicy").innerHTML = t.foot.policy.map(x => `<li>${esc(x)}</li>`).join("") +
+    `<li><a href="privacy.html">${esc(t.foot.privacy)}</a> · <button type="button" class="linklike" id="consentSettings">${esc(t.foot.cookieSettings)}</button></li>`;
+  const consentSettings = $("consentSettings");
+  if(consentSettings) consentSettings.onclick = () => window.ngOpenConsent?.();
   $("footCreditLabel").textContent = t.foot.creditLabel + " ";
   $("footRights").textContent = t.foot.rights;
   ["lnkOds", "lnkNccih", "lnkMedline", "lnkDsld"].forEach((id, i) => {
@@ -2455,7 +2510,7 @@ function renderCard(e){
     </div>` : ""}
     <div class="card-foot">
       <div class="links">
-        ${e.links.map(([lbl, url]) => `<a class="lnk" href="${esc(url)}" target="_blank" rel="noopener">${esc(t.linkLabels[lbl] || lbl)}</a>`).join("")}
+        ${e.links.map(([lbl, url]) => `<a class="lnk" href="${esc(url)}" target="_blank" rel="noopener">${esc(t.linkLabels[lbl] || lbl)}<span class="sr-only"> — ${esc(displayName(e))}</span></a>`).join("")}
         <span class="src">${esc(e.source)}</span>
       </div>
       <button class="detail-btn open-modal" data-name="${esc(e.name)}">${t.quickGuide}</button>
@@ -2497,11 +2552,45 @@ $("sections").addEventListener("keydown", ev => {
    ============================================================================ */
 let modalReturnFocus = null;
 
-function openModal(name){
+function updateDocumentMetaForEntry(e){
+  const x = e.ng || {};
+  const role = (lang === "ar" ? (x.role?.ar || x.role?.en) : (x.role?.en || x.role?.ar)) ||
+    (lang === "ar" ? (e.roleAr || e.role) : e.role) || "";
+  const description = role.replace(/\s+/g, " ").trim().slice(0, 155) || baseMeta.description;
+  const title = `${displayName(e)} — ${lang === "ar" ? "دليل المغذيات" : "The Nutrient Glossary"}`;
+  document.title = title;
+  document.querySelector('meta[name="description"]').setAttribute("content", description);
+  document.querySelector('meta[property="og:title"]').setAttribute("content", title);
+  document.querySelector('meta[property="og:description"]').setAttribute("content", description);
+  document.querySelector('meta[property="og:url"]').setAttribute("content", location.href);
+  document.querySelector('meta[name="twitter:title"]').setAttribute("content", title);
+  document.querySelector('meta[name="twitter:description"]').setAttribute("content", description);
+}
+
+function restoreDocumentMeta(){
+  document.title = baseMeta.title;
+  document.querySelector('meta[name="description"]').setAttribute("content", baseMeta.description);
+  document.querySelector('meta[property="og:title"]').setAttribute("content", baseMeta.title);
+  document.querySelector('meta[property="og:description"]').setAttribute("content", baseMeta.description);
+  document.querySelector('meta[property="og:url"]').setAttribute("content", languageUrl());
+  document.querySelector('meta[name="twitter:title"]').setAttribute("content", baseMeta.title);
+  document.querySelector('meta[name="twitter:description"]').setAttribute("content", baseMeta.description);
+}
+
+function openModal(name, pushHistory = true){
   const e = ENTRY_MAP[name];
   if(!e) return;
   const wasHidden = $("modalBackdrop").classList.contains("hidden");
   if(wasHidden) modalReturnFocus = document.activeElement;
+  if(pushHistory){
+    const slug = SLUG_BY_NAME.get(name);
+    if(slug && location.hash !== `#${slug}`){
+      const url = new URL(location.href);
+      url.hash = slug;
+      history.pushState({ entry: name }, "", url.href);
+    }
+  }
+  updateDocumentMetaForEntry(e);
   const t = UI[lang];
   const m = t.modal;
 
@@ -2553,9 +2642,12 @@ function openModal(name){
     html += `</div>`;
   }
   if(x.drugs?.length){
-    html += `<div class="modal-sec"><h4>${m.drugs}</h4><ul class="ng-list">${x.drugs.map(d =>
-      `<li><span class="sev ${esc(d.sev || "info")}">${esc(m.severity[d.sev] || m.severity.info)}</span>${esc(bidiRanges(L(d)))}
-        ${d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener" aria-label="${esc(m.sources)}">↗</a>` : ""}</li>`).join("")}</ul></div>`;
+    html += `<div class="modal-sec"><h4>${m.drugs}</h4><ul class="ng-list">${x.drugs.map(d => {
+      const registrySource = d.src && NG?.sourceRegistry?.[d.src];
+      const sourceName = registrySource ? (lang === "ar" ? registrySource.nameAr : registrySource.name) : "";
+      return `<li><span class="sev ${esc(d.sev || "info")}">${esc(m.severity[d.sev] || m.severity.info)}</span>${esc(bidiRanges(L(d)))}
+        ${d.url ? `<a href="${esc(d.url)}" target="_blank" rel="noopener" aria-label="${esc(m.sources)}">↗</a>` : ""}${sourceName ? `<span class="drug-src">${esc(sourceName)}</span>` : ""}</li>`;
+    }).join("")}</ul></div>`;
   }
   if(x.deficiency) html += `<div class="modal-sec"><h4>${m.deficiency}</h4><p>${esc(bidiRanges(L(x.deficiency)))}</p></div>`;
   if(x.excess) html += `<div class="modal-sec"><h4>${e.cat === "Herb" ? m.safety : m.excess}</h4><p>${esc(bidiRanges(L(x.excess)))}</p></div>`;
@@ -2613,10 +2705,16 @@ function openModal(name){
   }
 }
 
-function closeModal(){
+function closeModal(updateHistory = true){
   if($("modalBackdrop").classList.contains("hidden")) return;
   $("modalBackdrop").classList.add("hidden");
   document.body.classList.remove("modal-open");
+  if(updateHistory && entryNameFromHash()){
+    const url = new URL(location.href);
+    url.hash = "";
+    history.replaceState(history.state, "", url.href);
+  }
+  restoreDocumentMeta();
   if(modalReturnFocus && document.contains(modalReturnFocus)){
     modalReturnFocus.focus();
     if(modalReturnFocus.closest(".card")) modalReturnFocus.scrollIntoView({ block:"nearest" });
@@ -2625,6 +2723,11 @@ function closeModal(){
 }
 $("modalClose").onclick = closeModal;
 $("modalBackdrop").addEventListener("click", ev => { if(ev.target === $("modalBackdrop")) closeModal(); });
+window.addEventListener("hashchange", () => {
+  const name = entryNameFromHash();
+  if(name) openModal(name, false);
+  else closeModal(false);
+});
 $("modalBackdrop").addEventListener("keydown", ev => {
   if(ev.key !== "Tab") return;
   const focusables = [...$("modalBackdrop").querySelectorAll(
@@ -2745,9 +2848,14 @@ function buildPrintDocument(){
       const drugSrc = x.drugs.find(d => d.url)?.url || x.sources?.[0]?.url || "";
       const drugSource = (x.sources || []).find(s => s.url === drugSrc);
       const drugAccessed = drugSource?.accessed || meta.accessed;
+      const drugRegistryNames = [...new Set(x.drugs.map(d => d.src).filter(Boolean))]
+        .map(key => NG?.sourceRegistry?.[key])
+        .filter(Boolean)
+        .map(source => lang === "ar" ? source.nameAr : source.name);
       html += section(m.drugs, `<ul class="pr-list">${x.drugs.map(d =>
         `<li><span class="pr-sev">${esc(m.severity[d.sev] || m.severity.info)}:</span> ${esc(bidiRanges(L(d)))}</li>`).join("")}</ul>` +
-        (drugSrc ? `<p class="pr-source"><a href="${esc(drugSrc)}">${esc(drugSource?.label || m.sources)}</a> · ${esc(m.accessed)} ${esc(fmtDate(drugAccessed))}</p>` : ""));
+        (drugSrc ? `<p class="pr-source"><a href="${esc(drugSrc)}">${esc(drugSource?.label || m.sources)}</a> · ${esc(m.accessed)} ${esc(fmtDate(drugAccessed))}</p>` : "") +
+        (drugRegistryNames.length ? `<p class="pr-source">${drugRegistryNames.map(esc).join(" · ")}</p>` : ""));
     }
     html += section(m.deficiency, x.deficiency ? `<p>${esc(bidiRanges(L(x.deficiency)))}</p>` : "");
     html += section(e.cat === "Herb" ? m.safety : m.excess, x.excess ? `<p>${esc(bidiRanges(L(x.excess)))}</p>` : "");
@@ -2875,6 +2983,35 @@ $("clearPicks").onclick = () => { selectedPicks.clear(); renderInteractions(); }
    11. NIH DSLD v9 LIVE PRODUCT LABEL SEARCH
    ============================================================================ */
 const DSLD_BASE = "https://api.ods.od.nih.gov/dsld/v9";
+const DSLD_CACHE_KEY = "ng_dsld_cache_v1";
+const DSLD_CACHE_MAX = 60;
+const dsldCache = new Map();
+
+try {
+  const stored = JSON.parse(sessionStorage.getItem(DSLD_CACHE_KEY) || "{}");
+  Object.entries(stored).forEach(([url, data]) => dsldCache.set(url, data));
+} catch(e) {}
+
+function persistDsldCache(){
+  try {
+    while(dsldCache.size > DSLD_CACHE_MAX){
+      dsldCache.delete(dsldCache.keys().next().value);
+    }
+    sessionStorage.setItem(DSLD_CACHE_KEY, JSON.stringify(Object.fromEntries(dsldCache)));
+  } catch(e) {
+    /* sessionStorage can be full or disabled; the in-memory cache still works. */
+  }
+}
+
+async function dsldFetch(url){
+  if(dsldCache.has(url)) return dsldCache.get(url);
+  const response = await fetch(url);
+  if(!response.ok) throw new Error("HTTP " + response.status);
+  const data = await response.json();
+  dsldCache.set(url, data);
+  persistDsldCache();
+  return data;
+}
 
 function renderDsldSuggestions(){
   const suggestions = ["Vitamin D3", "Magnesium Glycinate", "Iron", "Zinc", "Ashwagandha", "Vitamin B12"];
@@ -2897,9 +3034,7 @@ async function searchLabels(from = 0){
 
   try {
     const url = `${DSLD_BASE}/browse-products?method=by_keyword&q=${encodeURIComponent(q)}&size=${dsldState.size}&from=${from}`;
-    const r = await fetch(url);
-    if(!r.ok) throw new Error("HTTP " + r.status);
-    const data = await r.json();
+    const data = await dsldFetch(url);
     const total = data.total?.value ?? 0;
     dsldState.total = total;
     const hits = data.hits || [];
@@ -2964,9 +3099,7 @@ $("labels").addEventListener("click", async ev => {
   btn.disabled = true;
   btn.textContent = "…";
   try {
-    const r = await fetch(`${DSLD_BASE}/label/${encodeURIComponent(id)}`);
-    if(!r.ok) throw new Error("HTTP " + r.status);
-    const lbl = await r.json();
+    const lbl = await dsldFetch(`${DSLD_BASE}/label/${encodeURIComponent(id)}`);
     const rows = (lbl.ingredientRows || []).slice(0, 16).map(i => {
       const q = i.quantity?.[0];
       const amt = q ? `${q.quantity ?? ""} ${q.unit ?? ""}`.trim() : "—";
@@ -3055,7 +3188,13 @@ window.addEventListener("resize", () => {
 $("langBtn").onclick = () => {
   lang = lang === "en" ? "ar" : "en";
   savePrefs();
+  const url = new URL(location.href);
+  if(lang === "ar") url.searchParams.set("lang", "ar");
+  else url.searchParams.delete("lang");
+  history.replaceState(history.state, "", url.href);
+  const openEntry = entryNameFromHash();
   applyLanguage();
+  if(openEntry) openModal(openEntry, false);
 };
 
 $("themeBtn").onclick = () => {
@@ -3080,6 +3219,14 @@ toTop.onclick = () => window.scrollTo({ top:0, behavior:"smooth" });
 
 applyTheme();
 applyLanguage();
+const initialEntry = entryNameFromHash();
+if(initialEntry) openModal(initialEntry, false);
+
+if("serviceWorker" in navigator && (location.protocol === "https:" || location.hostname === "localhost" || location.hostname === "127.0.0.1")){
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("sw.js").catch(() => {});
+  });
+}
 </script>
 </body>
 </html>

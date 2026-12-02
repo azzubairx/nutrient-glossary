@@ -1,0 +1,65 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Turmeric",
+  "ar": "الكركم (الكركمين)"
+ },
+ "aliases": [
+  "Curcuma longa",
+  "Curcumin",
+  "كركم",
+  "كركمين"
+ ],
+ "latin": "Curcuma longa",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Polyphenol-rich rhizome studied for joint inflammation and antioxidant pathways.",
+  "ar": "جذمور غني بالكركمين يُدرس لدعم المفاصل ومسارات مضادات الأكسدة."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": {
+  "en": "Black pepper piperine and lipid formulations are used to improve curcumin absorption.",
+  "ar": "يُستخدم البيبيرين الموجود في الفلفل الأسود والأشكال الدهنية لتحسين امتصاص الكركمين."
+ },
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "High-dose curcumin extracts may add to the effect of anticoagulants and antiplatelet drugs.",
+   "ar": "قد تضيف مستخلصات الكركمين عالية الجرعة إلى تأثير مضادات التخثر ومضادات الصفائح.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/turmeric",
+   "src": "nccih-index"
+  },
+  {
+   "en": "Rare liver injury has been reported with concentrated extracts; avoid combining with other hepatotoxic products.",
+   "ar": "سُجّلت إصابات كبدية نادرة مع المستخلصات المركزة؛ تُتجنب المشاركة مع منتجات أخرى سامة للكبد.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/turmeric",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Low natural absorption; often paired with piperine (black pepper) or lipid forms. High-dose extracts carry rare liver-injury cautions and mild blood-thinning potential.",
+  "ar": "امتصاصه الطبيعي منخفض، لذا يُقرن أحياناً بالفلفل الأسود (بيبيرين) أو بأشكال دهنية. المستخلصات المركزة تستدعي حذراً مع مميعات الدم، وسُجّلت معها حالات نادرة لإصابة الكبد."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Turmeric — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/turmeric",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

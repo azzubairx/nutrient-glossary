@@ -1,0 +1,45 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Saw palmetto",
+  "ar": "البلميط المنشاري"
+ },
+ "aliases": [
+  "Serenoa repens",
+  "بلميط منشاري"
+ ],
+ "latin": "Serenoa repens",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied for benign prostatic hyperplasia (BPH) urinary symptoms (large trials show little benefit over placebo).",
+  "ar": "يُدرس لأعراض تضخم البروستاتا الحميد (التجارب الكبرى أظهرت فائدة محدودة)."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "Inform your physician before PSA testing or urologic evaluation.",
+  "ar": "أخبر طبيبك قبل فحص البروستاتا (PSA)."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Saw palmetto — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/saw-palmetto",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

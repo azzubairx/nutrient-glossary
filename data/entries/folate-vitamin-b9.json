@@ -1,0 +1,473 @@
+{
+ "category": "Vitamin",
+ "name": {
+  "en": "Folate (Vitamin B9)",
+  "ar": "الفولات (فيتامين ب9 / حمض الفوليك)"
+ },
+ "aliases": [
+  "B9",
+  "Folic acid",
+  "L-methylfolate",
+  "5-MTHF",
+  "حمض الفوليك",
+  "فولات"
+ ],
+ "classification": {
+  "en": "Water-soluble vitamin",
+  "ar": "فيتامين ذائب في الماء"
+ },
+ "role": {
+  "en": "Crucial for DNA/RNA synthesis, red blood cell formation, and preventing neural tube defects in early pregnancy.",
+  "ar": "أساسي لبناء الحمض النووي وتكوين كريات الدم الحمراء والوقاية من تشوهات الأنبوب العصبي للجنين."
+ },
+ "foods": {
+  "en": "Dark leafy greens, beef liver, black-eyed peas, lentils, asparagus, avocado, fortified grains.",
+  "ar": "الورقيات الخضراء الداكنة، العدس والبقوليات، الهليون، الأفوكادو، الحبوب المدعمة."
+ },
+ "enhance": null,
+ "inhibit": {
+  "en": "Alcohol impairs folate absorption and metabolism.",
+  "ar": "يقلل الكحول من امتصاص الفولات واستقلابه."
+ },
+ "drugs": [
+  {
+   "en": "Methotrexate and other folate antagonists reduce folate activity.",
+   "ar": "يقلل الميثوتريكسات (methotrexate) ومضادات الفولات الأخرى من نشاط الفولات.",
+   "sev": "high",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional"
+  },
+  {
+   "en": "Anticonvulsants may lower folate status.",
+   "ar": "قد تخفض مضادات الاختلاج مستوى الفولات.",
+   "sev": "moderate",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional"
+  },
+  {
+   "en": "High folic acid can mask vitamin B12 deficiency while nerve damage progresses.",
+   "ar": "قد يخفي حمض الفوليك العالي نقص فيتامين ب12 بينما يتقدم التلف العصبي.",
+   "sev": "high",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional"
+  }
+ ],
+ "deficiency": {
+  "en": "Megaloblastic anemia, fatigue and glossitis; neural-tube defects in pregnancy.",
+  "ar": "فقر الدم الضخم الأرومات (megaloblastic anemia) والإرهاق والتهاب اللسان؛ وعيوب الأنبوب العصبي في الحمل."
+ },
+ "excess": {
+  "en": "Masks vitamin B12 deficiency and may worsen neurological damage; UL 1,000 mcg folic acid.",
+  "ar": "يخفي نقص فيتامين ب12 وقد يفاقم التلف العصبي؛ الحد الأعلى 1,000 مكغ من حمض الفوليك."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Folate (Vitamin B9) — NIH ODS consumer fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Folate-Consumer",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Folate (Vitamin B9) — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17",
+ "ulNote": {
+  "en": "Synthetic folic acid from supplements and fortified foods; no UL for naturally occurring food folate.",
+  "ar": "حمض الفوليك الصناعي من المكملات والأغذية المدعمة؛ لا يوجد حد أعلى للفولات الطبيعي في الغذاء."
+ },
+ "rda": {
+  "en": "400 mcg DFE (600 mcg pregnancy)",
+  "ar": "400 مكغ مكافئ فولات (DFE)، و600 مكغ للحامل"
+ },
+ "ul": {
+  "en": "1,000 mcg (synthetic folic acid)",
+  "ar": "1,000 مكغ (لحمض الفوليك الصناعي)"
+ },
+ "dri": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "Birth to 6 months",
+     "ar": "من الولادة إلى 6 أشهر"
+    },
+    "male": {
+     "en": "65 mcg DFE*",
+     "ar": "65 مكغ DFE*"
+    },
+    "female": {
+     "en": "65 mcg DFE*",
+     "ar": "65 مكغ DFE*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "80 mcg DFE*",
+     "ar": "80 مكغ DFE*"
+    },
+    "female": {
+     "en": "80 mcg DFE*",
+     "ar": "80 مكغ DFE*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "150 mcg DFE",
+     "ar": "150 مكغ DFE"
+    },
+    "female": {
+     "en": "150 mcg DFE",
+     "ar": "150 مكغ DFE"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "200 mcg DFE",
+     "ar": "200 مكغ DFE"
+    },
+    "female": {
+     "en": "200 mcg DFE",
+     "ar": "200 مكغ DFE"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "300 mcg DFE",
+     "ar": "300 مكغ DFE"
+    },
+    "female": {
+     "en": "300 mcg DFE",
+     "ar": "300 مكغ DFE"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "400 mcg DFE",
+     "ar": "400 مكغ DFE"
+    },
+    "female": {
+     "en": "400 mcg DFE",
+     "ar": "400 مكغ DFE"
+    },
+    "pregnancy": {
+     "en": "600 mcg DFE",
+     "ar": "600 مكغ DFE"
+    },
+    "lactation": {
+     "en": "500 mcg DFE",
+     "ar": "500 مكغ DFE"
+    }
+   },
+   {
+    "age": {
+     "en": "19+ years",
+     "ar": "19 سنة فأكثر"
+    },
+    "male": {
+     "en": "400 mcg DFE",
+     "ar": "400 مكغ DFE"
+    },
+    "female": {
+     "en": "400 mcg DFE",
+     "ar": "400 مكغ DFE"
+    },
+    "pregnancy": {
+     "en": "600 mcg DFE",
+     "ar": "600 مكغ DFE"
+    },
+    "lactation": {
+     "en": "500 mcg DFE",
+     "ar": "500 مكغ DFE"
+    }
+   }
+  ],
+  "source": {
+   "label": "Folate (Vitamin B9) — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "Values for every life stage as published by the National Academies and reproduced by NIH ODS. An asterisk (*) marks an Adequate Intake (AI); values without one are RDAs. Pregnancy and lactation columns are shown only where the source reports them.",
+   "ar": "قيم جميع مراحل العمر كما نشرتها الأكاديميات الوطنية وأعاد مكتب المكملات الغذائية نشرها. وتشير العلامة (*) إلى المدخول الكافي (AI)، أما القيم بلا علامة فهي المدخول الموصى به (RDA). وتظهر أعمدة الحمل والإرضاع فقط حيث يوردها المصدر."
+  }
+ },
+ "ulTable": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "Birth to 6 months",
+     "ar": "من الولادة إلى 6 أشهر"
+    },
+    "male": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "female": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "female": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "300 mcg",
+     "ar": "300 مكغ"
+    },
+    "female": {
+     "en": "300 mcg",
+     "ar": "300 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "400 mcg",
+     "ar": "400 مكغ"
+    },
+    "female": {
+     "en": "400 mcg",
+     "ar": "400 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "600 mcg",
+     "ar": "600 مكغ"
+    },
+    "female": {
+     "en": "600 mcg",
+     "ar": "600 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "800 mcg",
+     "ar": "800 مكغ"
+    },
+    "female": {
+     "en": "800 mcg",
+     "ar": "800 مكغ"
+    },
+    "pregnancy": {
+     "en": "800 mcg",
+     "ar": "800 مكغ"
+    },
+    "lactation": {
+     "en": "800 mcg",
+     "ar": "800 مكغ"
+    }
+   },
+   {
+    "age": {
+     "en": "19+ years",
+     "ar": "19 سنة فأكثر"
+    },
+    "male": {
+     "en": "1,000 mcg",
+     "ar": "1,000 مكغ"
+    },
+    "female": {
+     "en": "1,000 mcg",
+     "ar": "1,000 مكغ"
+    },
+    "pregnancy": {
+     "en": "1,000 mcg",
+     "ar": "1,000 مكغ"
+    },
+    "lactation": {
+     "en": "1,000 mcg",
+     "ar": "1,000 مكغ"
+    }
+   }
+  ],
+  "source": {
+   "label": "Folate (Vitamin B9) — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Folate-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
+   "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+  }
+ }
+}

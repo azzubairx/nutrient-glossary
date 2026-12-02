@@ -1,0 +1,458 @@
+{
+ "category": "Mineral",
+ "name": {
+  "en": "Copper",
+  "ar": "النحاس"
+ },
+ "aliases": [
+  "Copper bisglycinate",
+  "نحاس"
+ ],
+ "classification": {
+  "en": "Trace mineral",
+  "ar": "معدن نزر (أثري)"
+ },
+ "role": {
+  "en": "Works in iron metabolism, red blood cell formation, connective tissue cross-linking, and nerve/antioxidant enzymes.",
+  "ar": "ضروري لاستقلاب الحديد وتكوين كريات الدم الحمراء وتقوية الأنسجة الضامة وصحة الأعصاب."
+ },
+ "foods": {
+  "en": "Beef liver, oysters, cashews, sunflower seeds, dark chocolate, chickpeas, mushrooms.",
+  "ar": "الكبد، المحار، الكاجو، بذور دوار الشمس، الشوكولاتة الداكنة، الحمص، المشروم."
+ },
+ "enhance": null,
+ "inhibit": {
+  "en": "High-dose zinc, iron and vitamin C can reduce copper absorption.",
+  "ar": "قد تقلل جرعات الزنك والحديد وفيتامين سي العالية من امتصاص النحاس."
+ },
+ "drugs": [
+  {
+   "en": "Zinc supplements can induce copper deficiency.",
+   "ar": "قد تسبب مكملات الزنك نقصاً في النحاس.",
+   "sev": "moderate",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional"
+  },
+  {
+   "en": "Penicillamine chelates copper.",
+   "ar": "يرتبط البنسيلامين (penicillamine) بالنحاس ويطرحه.",
+   "sev": "info",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional"
+  }
+ ],
+ "deficiency": {
+  "en": "Anemia, neutropenia, neuropathy, osteoporosis and depigmentation.",
+  "ar": "فقر الدم ونقص العدلات (neutropenia) واعتلال الأعصاب وهشاشة العظام وفقدان التصبغ."
+ },
+ "excess": {
+  "en": "Liver damage and GI upset. UL 10,000 mcg.",
+  "ar": "تلف الكبد واضطراب الهضم. الحد الأعلى 10,000 مكغ."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Copper — NIH ODS consumer fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Copper-Consumer",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Copper — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17",
+ "rda": {
+  "en": "900 mcg",
+  "ar": "900 مكغ"
+ },
+ "ul": {
+  "en": "10,000 mcg (10 mg)",
+  "ar": "10,000 مكغ (10 ملغ)"
+ },
+ "dri": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "Birth to 6 months",
+     "ar": "من الولادة إلى 6 أشهر"
+    },
+    "male": {
+     "en": "200 mcg",
+     "ar": "200 مكغ"
+    },
+    "female": {
+     "en": "200 mcg",
+     "ar": "200 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "220 mcg",
+     "ar": "220 مكغ"
+    },
+    "female": {
+     "en": "220 mcg",
+     "ar": "220 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "340 mcg",
+     "ar": "340 مكغ"
+    },
+    "female": {
+     "en": "340 mcg",
+     "ar": "340 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "440 mcg",
+     "ar": "440 مكغ"
+    },
+    "female": {
+     "en": "440 mcg",
+     "ar": "440 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "700 mcg",
+     "ar": "700 مكغ"
+    },
+    "female": {
+     "en": "700 mcg",
+     "ar": "700 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "890 mcg",
+     "ar": "890 مكغ"
+    },
+    "female": {
+     "en": "890 mcg",
+     "ar": "890 مكغ"
+    },
+    "pregnancy": {
+     "en": "1,000 mcg",
+     "ar": "1,000 مكغ"
+    },
+    "lactation": {
+     "en": "1,300 mcg",
+     "ar": "1,300 مكغ"
+    }
+   },
+   {
+    "age": {
+     "en": "19+ years",
+     "ar": "19 سنة فأكثر"
+    },
+    "male": {
+     "en": "900 mcg",
+     "ar": "900 مكغ"
+    },
+    "female": {
+     "en": "900 mcg",
+     "ar": "900 مكغ"
+    },
+    "pregnancy": {
+     "en": "1,000 mcg",
+     "ar": "1,000 مكغ"
+    },
+    "lactation": {
+     "en": "1,300 mcg",
+     "ar": "1,300 مكغ"
+    }
+   }
+  ],
+  "source": {
+   "label": "Copper — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "Values for every life stage as published by the National Academies and reproduced by NIH ODS. An asterisk (*) marks an Adequate Intake (AI); values without one are RDAs. Pregnancy and lactation columns are shown only where the source reports them.",
+   "ar": "قيم جميع مراحل العمر كما نشرتها الأكاديميات الوطنية وأعاد مكتب المكملات الغذائية نشرها. وتشير العلامة (*) إلى المدخول الكافي (AI)، أما القيم بلا علامة فهي المدخول الموصى به (RDA). وتظهر أعمدة الحمل والإرضاع فقط حيث يوردها المصدر."
+  }
+ },
+ "ulTable": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "Birth to 6 months",
+     "ar": "من الولادة إلى 6 أشهر"
+    },
+    "male": {
+     "en": "None established*",
+     "ar": "لا يوجد حد محدد*"
+    },
+    "female": {
+     "en": "None established*",
+     "ar": "لا يوجد حد محدد*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "None established*",
+     "ar": "لا يوجد حد محدد*"
+    },
+    "female": {
+     "en": "None established*",
+     "ar": "لا يوجد حد محدد*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "1,000 mcg",
+     "ar": "1,000 مكغ"
+    },
+    "female": {
+     "en": "1,000 mcg",
+     "ar": "1,000 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "3,000 mcg",
+     "ar": "3,000 مكغ"
+    },
+    "female": {
+     "en": "3,000 mcg",
+     "ar": "3,000 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "5,000 mcg",
+     "ar": "5,000 مكغ"
+    },
+    "female": {
+     "en": "5,000 mcg",
+     "ar": "5,000 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "8,000 mcg",
+     "ar": "8,000 مكغ"
+    },
+    "female": {
+     "en": "8,000 mcg",
+     "ar": "8,000 مكغ"
+    },
+    "pregnancy": {
+     "en": "8,000 mcg",
+     "ar": "8,000 مكغ"
+    },
+    "lactation": {
+     "en": "8,000 mcg",
+     "ar": "8,000 مكغ"
+    }
+   },
+   {
+    "age": {
+     "en": "19+ years",
+     "ar": "19 سنة فأكثر"
+    },
+    "male": {
+     "en": "10,000 mcg",
+     "ar": "10,000 مكغ"
+    },
+    "female": {
+     "en": "10,000 mcg",
+     "ar": "10,000 مكغ"
+    },
+    "pregnancy": {
+     "en": "10,000 mcg",
+     "ar": "10,000 مكغ"
+    },
+    "lactation": {
+     "en": "10,000 mcg",
+     "ar": "10,000 مكغ"
+    }
+   }
+  ],
+  "source": {
+   "label": "Copper — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Copper-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
+   "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+  }
+ }
+}

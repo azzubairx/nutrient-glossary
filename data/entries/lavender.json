@@ -1,0 +1,46 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Lavender",
+  "ar": "اللافندر (الخزامى)"
+ },
+ "aliases": [
+  "Lavandula",
+  "لافندر",
+  "خزامى"
+ ],
+ "latin": "",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied via aromatherapy and oral preparations for mild anxiety.",
+  "ar": "يُدرس عبر الاستنشاق أو المستخلصات الفموية للقلق الخفيف."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "Essential oils should never be swallowed undiluted.",
+  "ar": "الزيوت العطرية لا تُبلع مباشرة دون تخفيف أو مستحضر مخصص."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Lavender — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/lavender",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -1,0 +1,44 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Acai",
+  "ar": "الآساي"
+ },
+ "aliases": [
+  "آساي"
+ ],
+ "latin": "Euterpe oleracea",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Antioxidant-rich palm berry; limited clinical proof for weight loss or anti-aging.",
+  "ar": "ثمار غنية بمضادات الأكسدة، دون أدلة قوية على إنقاص الوزن."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "No strong clinical evidence supports weight-loss or anti-ageing claims; whole foods remain the better antioxidant source.",
+  "ar": "لا توجد أدلة سريرية قوية لإنقاص الوزن أو مقاومة الشيخوخة؛ الاعتماد على الغذاء الكامل أفضل لمضادات الأكسدة."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Acai — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/acai",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

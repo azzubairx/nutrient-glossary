@@ -1,0 +1,60 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Ginseng (Asian)",
+  "ar": "الجنسنغ الآسيوي"
+ },
+ "aliases": [
+  "Panax ginseng",
+  "جنسنغ"
+ ],
+ "latin": "Panax ginseng",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied for fatigue, cognition, and glucose metabolism.",
+  "ar": "يُدرس للنشاط والتركيز ودعم سكر الدم."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "May interact with warfarin and with blood-glucose-lowering medicines.",
+   "ar": "قد يتداخل مع الوارفارين ومع أدوية خفض سكر الدم.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/asian-ginseng",
+   "src": "nccih-index"
+  },
+  {
+   "en": "Can add to the effects of stimulants and cause insomnia.",
+   "ar": "قد يضيف إلى تأثير المنبهات ويسبب الأرق.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/asian-ginseng",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "May cause insomnia, affect blood sugar, and interact with warfarin and stimulants.",
+  "ar": "قد يسبب أرقاً ويتداخل مع الوارفارين وأدوية السكري."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Ginseng (Asian) — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/asian-ginseng",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

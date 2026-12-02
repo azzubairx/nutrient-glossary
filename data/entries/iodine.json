@@ -1,0 +1,459 @@
+{
+ "category": "Mineral",
+ "name": {
+  "en": "Iodine",
+  "ar": "اليود"
+ },
+ "aliases": [
+  "Potassium iodide",
+  "Kelp",
+  "يود"
+ ],
+ "classification": {
+  "en": "Trace mineral",
+  "ar": "معدن نزر (أثري)"
+ },
+ "role": {
+  "en": "Essential building block of thyroid hormones (T3 & T4), regulating metabolism and fetal brain development.",
+  "ar": "المكون الأساسي لهرمونات الغدة الدرقية (T3 و T4) المنظمة للأيض ونمو دماغ الجنين."
+ },
+ "foods": {
+  "en": "Iodized salt, cod, shrimp, seaweed (kelp/nori), dairy, eggs.",
+  "ar": "الملح المدعم باليود، الأسماك البحرية، الروبيان، الأعشاب البحرية، الألبان، البيض."
+ },
+ "enhance": null,
+ "inhibit": {
+  "en": "Goitrogens such as cassava and raw cruciferous vegetables can impair thyroid iodine uptake when intake is low.",
+  "ar": "قد تعيق المواد المسببة للدراق (goitrogens) مثل الكسافا والخضروات الصليبية النيئة امتصاص اليود في الغدة الدرقية عند انخفاض المدخول."
+ },
+ "drugs": [
+  {
+   "en": "Amiodarone and lithium affect thyroid function and iodine status.",
+   "ar": "يؤثر الأميودارون (amiodarone) والليثيوم على وظيفة الغدة الدرقية وحالة اليود.",
+   "sev": "high",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional"
+  },
+  {
+   "en": "Iodinated contrast media can cause thyroid dysfunction.",
+   "ar": "قد تسبب وسائط التباين المحتوية على اليود اضطراباً في الغدة الدرقية.",
+   "sev": "moderate",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional"
+  }
+ ],
+ "deficiency": {
+  "en": "Goitre, hypothyroidism, cretinism and cognitive impairment.",
+  "ar": "تضخم الغدة الدرقية (goitre) وقصور الغدة (hypothyroidism) والكرتينية (cretinism) وضعف الإدراك."
+ },
+ "excess": {
+  "en": "Thyroid dysfunction (hyper- or hypothyroidism) and goitre. UL 1,100 mcg.",
+  "ar": "اضطراب وظيفة الغدة الدرقية (فرط أو قصور) وتضخمها. الحد الأعلى 1,100 مكغ."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Iodine — NIH ODS consumer fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Iodine-Consumer",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Iodine — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17",
+ "rda": {
+  "en": "150 mcg (220 mcg pregnancy)",
+  "ar": "150 مكغ (220 مكغ للحامل)"
+ },
+ "ul": {
+  "en": "1,100 mcg",
+  "ar": "1,100 مكغ"
+ },
+ "dri": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "Birth to 6 months",
+     "ar": "من الولادة إلى 6 أشهر"
+    },
+    "male": {
+     "en": "110 mcg*",
+     "ar": "110 مكغ*"
+    },
+    "female": {
+     "en": "110 mcg*",
+     "ar": "110 مكغ*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "130 mcg*",
+     "ar": "130 مكغ*"
+    },
+    "female": {
+     "en": "130 mcg*",
+     "ar": "130 مكغ*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "90 mcg",
+     "ar": "90 مكغ"
+    },
+    "female": {
+     "en": "90 mcg",
+     "ar": "90 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "90 mcg",
+     "ar": "90 مكغ"
+    },
+    "female": {
+     "en": "90 mcg",
+     "ar": "90 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "120 mcg",
+     "ar": "120 مكغ"
+    },
+    "female": {
+     "en": "120 mcg",
+     "ar": "120 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "150 mcg",
+     "ar": "150 مكغ"
+    },
+    "female": {
+     "en": "150 mcg",
+     "ar": "150 مكغ"
+    },
+    "pregnancy": {
+     "en": "220 mcg",
+     "ar": "220 مكغ"
+    },
+    "lactation": {
+     "en": "290 mcg",
+     "ar": "290 مكغ"
+    }
+   },
+   {
+    "age": {
+     "en": "19+ years",
+     "ar": "19 سنة فأكثر"
+    },
+    "male": {
+     "en": "150 mcg",
+     "ar": "150 مكغ"
+    },
+    "female": {
+     "en": "150 mcg",
+     "ar": "150 مكغ"
+    },
+    "pregnancy": {
+     "en": "220 mcg",
+     "ar": "220 مكغ"
+    },
+    "lactation": {
+     "en": "290 mcg",
+     "ar": "290 مكغ"
+    }
+   }
+  ],
+  "source": {
+   "label": "Iodine — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "Values for every life stage as published by the National Academies and reproduced by NIH ODS. An asterisk (*) marks an Adequate Intake (AI); values without one are RDAs. Pregnancy and lactation columns are shown only where the source reports them.",
+   "ar": "قيم جميع مراحل العمر كما نشرتها الأكاديميات الوطنية وأعاد مكتب المكملات الغذائية نشرها. وتشير العلامة (*) إلى المدخول الكافي (AI)، أما القيم بلا علامة فهي المدخول الموصى به (RDA). وتظهر أعمدة الحمل والإرضاع فقط حيث يوردها المصدر."
+  }
+ },
+ "ulTable": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "Birth to 6 months",
+     "ar": "من الولادة إلى 6 أشهر"
+    },
+    "male": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "female": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "female": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "200 mcg",
+     "ar": "200 مكغ"
+    },
+    "female": {
+     "en": "200 mcg",
+     "ar": "200 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "300 mcg",
+     "ar": "300 مكغ"
+    },
+    "female": {
+     "en": "300 mcg",
+     "ar": "300 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "600 mcg",
+     "ar": "600 مكغ"
+    },
+    "female": {
+     "en": "600 mcg",
+     "ar": "600 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "900 mcg",
+     "ar": "900 مكغ"
+    },
+    "female": {
+     "en": "900 mcg",
+     "ar": "900 مكغ"
+    },
+    "pregnancy": {
+     "en": "900 mcg",
+     "ar": "900 مكغ"
+    },
+    "lactation": {
+     "en": "900 mcg",
+     "ar": "900 مكغ"
+    }
+   },
+   {
+    "age": {
+     "en": "19+ years",
+     "ar": "19 سنة فأكثر"
+    },
+    "male": {
+     "en": "1,100 mcg",
+     "ar": "1,100 مكغ"
+    },
+    "female": {
+     "en": "1,100 mcg",
+     "ar": "1,100 مكغ"
+    },
+    "pregnancy": {
+     "en": "1,100 mcg",
+     "ar": "1,100 مكغ"
+    },
+    "lactation": {
+     "en": "1,100 mcg",
+     "ar": "1,100 مكغ"
+    }
+   }
+  ],
+  "source": {
+   "label": "Iodine — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
+   "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+  }
+ }
+}

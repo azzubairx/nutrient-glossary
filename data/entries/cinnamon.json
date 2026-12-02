@@ -1,0 +1,53 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Cinnamon",
+  "ar": "القرفة"
+ },
+ "aliases": [
+  "Cinnamomum",
+  "قرفة"
+ ],
+ "latin": "",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied for blood sugar support (evidence remains inconclusive).",
+  "ar": "تُدرس لدعم سكر الدم (الأدلة غير حاسمة)."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Cassia cinnamon is high in coumarin, which can stress the liver in high supplement doses.",
+   "ar": "تحتوي قرفة الكاسيا على نسبة عالية من الكومارين الذي قد يرهق الكبد بجرعات المكملات العالية.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/cinnamon",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Cassia cinnamon is high in coumarin, which in heavy supplement doses can stress the liver; Ceylon cinnamon is much lower in coumarin.",
+  "ar": "قرفة الكاسيا عالية الكومارين، الذي قد يرهق الكبد عند الإفراط في المكملات؛ أما قرفة سيلان فتحتوي على نسبة أقل بكثير."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Cinnamon — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/cinnamon",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

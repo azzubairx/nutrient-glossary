@@ -1,0 +1,44 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Bilberry",
+  "ar": "العنبية (التوت الأزرق البري)"
+ },
+ "aliases": [
+  "عنبية"
+ ],
+ "latin": "Vaccinium myrtillus",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Anthocyanin-rich berry studied for eye/vascular support.",
+  "ar": "ثمار غنية بالأنثوسيانين تُدرس لصحة العين والأوعية."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "Leaf extracts in high doses are unsafe long-term; fruit is generally safe.",
+  "ar": "ثماره آمنة عموماً، أما مستخلص الأوراق بجرعات عالية فغير آمن على المدى الطويل."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Bilberry — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/bilberry",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

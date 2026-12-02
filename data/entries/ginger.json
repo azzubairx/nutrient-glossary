@@ -1,0 +1,53 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Ginger",
+  "ar": "الزنجبيل"
+ },
+ "aliases": [
+  "Zingiber officinale",
+  "زنجبيل"
+ ],
+ "latin": "Zingiber officinale",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Well-studied for nausea (motion sickness, pregnancy-related, post-op) and mild GI/joint support.",
+  "ar": "من الأعشاب المدروسة جيداً للغثيان (دوار الحركة، وغثيان الحمل، وبعد الجراحة)، ولدعم الهضم والمفاصل بشكل خفيف."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "High supplemental doses may mildly inhibit platelet aggregation; caution with anticoagulants.",
+   "ar": "قد تثبط الجرعات المكملة العالية تجمع الصفائح بشكل خفيف؛ يُحذر مع مضادات التخثر.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/ginger",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "High supplemental doses may mildly inhibit platelet aggregation; check with clinician during pregnancy or with blood thinners.",
+  "ar": "الجرعات المكملة العالية قد تثبط تجمع الصفائح بشكل خفيف؛ استشر الطبيب أثناء الحمل أو مع مميعات الدم."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Ginger — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/ginger",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

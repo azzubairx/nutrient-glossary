@@ -1,0 +1,460 @@
+{
+ "category": "Mineral",
+ "name": {
+  "en": "Zinc",
+  "ar": "الزنك"
+ },
+ "aliases": [
+  "Zinc picolinate",
+  "Zinc gluconate",
+  "Zinc citrate",
+  "زنك"
+ ],
+ "classification": {
+  "en": "Trace mineral",
+  "ar": "معدن نزر (أثري)"
+ },
+ "role": {
+  "en": "Supports immune defense, DNA/protein synthesis, wound healing, taste/smell, and reproductive health.",
+  "ar": "يدعم المناعة، والتئام الجروح، وبناء البروتينات والحمض النووي، وحاسة التذوق والشم."
+ },
+ "foods": {
+  "en": "Oysters, beef, crab, pumpkin seeds, chickpeas, cashews, dairy.",
+  "ar": "المحار، اللحم البقري، السلطعون، بذور اليقطين، الحمص، الكاجو، الألبان."
+ },
+ "enhance": null,
+ "inhibit": {
+  "en": "Phytates and high-dose iron or calcium reduce absorption.",
+  "ar": "تقلل الفيتات وجرعات الحديد أو الكالسيوم العالية من الامتصاص."
+ },
+ "drugs": [
+  {
+   "en": "Penicillamine, tetracyclines/quinolones and levothyroxine bind zinc; separate doses.",
+   "ar": "يرتبط البنسيلامين والتتراسيكلينات/الكينولونات والليفوثيروكسين بالزنك؛ يُفصل بين الجرعات.",
+   "sev": "high",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional"
+  },
+  {
+   "en": "Long-term high-dose zinc causes copper deficiency.",
+   "ar": "تسبب جرعات الزنك العالية طويلة الأمد نقصاً في النحاس.",
+   "sev": "moderate",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional"
+  }
+ ],
+ "deficiency": {
+  "en": "Growth retardation, delayed wound healing, immune dysfunction and hypogonadism.",
+  "ar": "تأخر النمو وبطء شفاء الجروح وضعف المناعة وقصور الغدد التناسلية (hypogonadism)."
+ },
+ "excess": {
+  "en": "Nausea, copper deficiency and impaired immunity. UL 40 mg.",
+  "ar": "غثيان ونقص النحاس وضعف المناعة. الحد الأعلى 40 ملغ."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Zinc — NIH ODS consumer fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Zinc-Consumer",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Zinc — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17",
+ "rda": {
+  "en": "11 mg (M) / 8 mg (F)",
+  "ar": "11 ملغ (رجال) / 8 ملغ (نساء)"
+ },
+ "ul": {
+  "en": "40 mg",
+  "ar": "40 ملغ"
+ },
+ "dri": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "0–6 months",
+     "ar": "0–6 أشهر"
+    },
+    "male": {
+     "en": "2 mg",
+     "ar": "2 ملغ"
+    },
+    "female": {
+     "en": "2 mg",
+     "ar": "2 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "3 mg",
+     "ar": "3 ملغ"
+    },
+    "female": {
+     "en": "3 mg",
+     "ar": "3 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "3 mg",
+     "ar": "3 ملغ"
+    },
+    "female": {
+     "en": "3 mg",
+     "ar": "3 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "5 mg",
+     "ar": "5 ملغ"
+    },
+    "female": {
+     "en": "5 mg",
+     "ar": "5 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "8 mg",
+     "ar": "8 ملغ"
+    },
+    "female": {
+     "en": "8 mg",
+     "ar": "8 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "11 mg",
+     "ar": "11 ملغ"
+    },
+    "female": {
+     "en": "9 mg",
+     "ar": "9 ملغ"
+    },
+    "pregnancy": {
+     "en": "12 mg",
+     "ar": "12 ملغ"
+    },
+    "lactation": {
+     "en": "13 mg",
+     "ar": "13 ملغ"
+    }
+   },
+   {
+    "age": {
+     "en": "19+ years",
+     "ar": "19 سنة فأكثر"
+    },
+    "male": {
+     "en": "11 mg",
+     "ar": "11 ملغ"
+    },
+    "female": {
+     "en": "8 mg",
+     "ar": "8 ملغ"
+    },
+    "pregnancy": {
+     "en": "11 mg",
+     "ar": "11 ملغ"
+    },
+    "lactation": {
+     "en": "12 mg",
+     "ar": "12 ملغ"
+    }
+   }
+  ],
+  "source": {
+   "label": "Zinc — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "Values for every life stage as published by the National Academies and reproduced by NIH ODS. An asterisk (*) marks an Adequate Intake (AI); values without one are RDAs. Pregnancy and lactation columns are shown only where the source reports them.",
+   "ar": "قيم جميع مراحل العمر كما نشرتها الأكاديميات الوطنية وأعاد مكتب المكملات الغذائية نشرها. وتشير العلامة (*) إلى المدخول الكافي (AI)، أما القيم بلا علامة فهي المدخول الموصى به (RDA). وتظهر أعمدة الحمل والإرضاع فقط حيث يوردها المصدر."
+  }
+ },
+ "ulTable": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "0–6 months",
+     "ar": "0–6 أشهر"
+    },
+    "male": {
+     "en": "4 mg",
+     "ar": "4 ملغ"
+    },
+    "female": {
+     "en": "4 mg",
+     "ar": "4 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "5 mg",
+     "ar": "5 ملغ"
+    },
+    "female": {
+     "en": "5 mg",
+     "ar": "5 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "7 mg",
+     "ar": "7 ملغ"
+    },
+    "female": {
+     "en": "7 mg",
+     "ar": "7 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "12 mg",
+     "ar": "12 ملغ"
+    },
+    "female": {
+     "en": "12 mg",
+     "ar": "12 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "23 mg",
+     "ar": "23 ملغ"
+    },
+    "female": {
+     "en": "23 mg",
+     "ar": "23 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "34 mg",
+     "ar": "34 ملغ"
+    },
+    "female": {
+     "en": "34 mg",
+     "ar": "34 ملغ"
+    },
+    "pregnancy": {
+     "en": "34 mg",
+     "ar": "34 ملغ"
+    },
+    "lactation": {
+     "en": "34 mg",
+     "ar": "34 ملغ"
+    }
+   },
+   {
+    "age": {
+     "en": "19+ years",
+     "ar": "19 سنة فأكثر"
+    },
+    "male": {
+     "en": "40 mg",
+     "ar": "40 ملغ"
+    },
+    "female": {
+     "en": "40 mg",
+     "ar": "40 ملغ"
+    },
+    "pregnancy": {
+     "en": "40 mg",
+     "ar": "40 ملغ"
+    },
+    "lactation": {
+     "en": "40 mg",
+     "ar": "40 ملغ"
+    }
+   }
+  ],
+  "source": {
+   "label": "Zinc — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Zinc-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
+   "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+  }
+ }
+}

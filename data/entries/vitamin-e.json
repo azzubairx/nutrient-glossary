@@ -1,0 +1,455 @@
+{
+ "category": "Vitamin",
+ "name": {
+  "en": "Vitamin E",
+  "ar": "فيتامين هـ"
+ },
+ "aliases": [
+  "Alpha-tocopherol",
+  "Tocopherol",
+  "توكوفيرول"
+ ],
+ "classification": {
+  "en": "Fat-soluble vitamin",
+  "ar": "فيتامين ذائب في الدهون"
+ },
+ "role": {
+  "en": "Fat-soluble chain-breaking antioxidant protecting cell membranes and lipids from oxidative damage.",
+  "ar": "مضاد أكسدة ذائب في الدهون يحمي أغشية الخلايا والدهون من التأكسد."
+ },
+ "foods": {
+  "en": "Wheat germ oil, sunflower seeds, almonds, hazelnuts, peanut butter, spinach.",
+  "ar": "زيت جنين القمح، بذور دوار الشمس، اللوز، البندق، السبانخ."
+ },
+ "enhance": {
+  "en": "Absorbed with dietary fat.",
+  "ar": "يُمتص مع الدهون الغذائية."
+ },
+ "inhibit": {
+  "en": "Orlistat and cholestyramine reduce absorption.",
+  "ar": "يقلل الأوريستات والكوليستيرامين من الامتصاص."
+ },
+ "drugs": [
+  {
+   "en": "High doses increase bleeding risk with anticoagulants and antiplatelet drugs.",
+   "ar": "تزيد الجرعات العالية خطر النزيف مع مضادات التخثر ومضادات الصفائح.",
+   "sev": "high",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional"
+  }
+ ],
+ "deficiency": {
+  "en": "Rare: haemolytic anemia, peripheral neuropathy and retinopathy.",
+  "ar": "نادر: فقر الدم الانحلالي واعتلال الأعصاب الطرفية واعتلال الشبكية."
+ },
+ "excess": {
+  "en": "Increases bleeding risk, including haemorrhagic stroke. UL 1,000 mg.",
+  "ar": "يزيد خطر النزيف، بما في ذلك السكتة النزفية. الحد الأعلى 1,000 ملغ."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Vitamin E — NIH ODS consumer fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminE-Consumer",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Vitamin E — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17",
+ "rda": {
+  "en": "15 mg (alpha-tocopherol)",
+  "ar": "15 ملغ (ألفا توكوفيرول)"
+ },
+ "ul": {
+  "en": "1,000 mg (supplemental)",
+  "ar": "1,000 ملغ (من المكملات)"
+ },
+ "dri": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "0–6 months",
+     "ar": "0–6 أشهر"
+    },
+    "male": {
+     "en": "4 mg*",
+     "ar": "4 ملغ*"
+    },
+    "female": {
+     "en": "4 mg*",
+     "ar": "4 ملغ*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "5 mg*",
+     "ar": "5 ملغ*"
+    },
+    "female": {
+     "en": "5 mg*",
+     "ar": "5 ملغ*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "6 mg",
+     "ar": "6 ملغ"
+    },
+    "female": {
+     "en": "6 mg",
+     "ar": "6 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "7 mg",
+     "ar": "7 ملغ"
+    },
+    "female": {
+     "en": "7 mg",
+     "ar": "7 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "11 mg",
+     "ar": "11 ملغ"
+    },
+    "female": {
+     "en": "11 mg",
+     "ar": "11 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "15 mg",
+     "ar": "15 ملغ"
+    },
+    "female": {
+     "en": "15 mg",
+     "ar": "15 ملغ"
+    },
+    "pregnancy": {
+     "en": "15 mg",
+     "ar": "15 ملغ"
+    },
+    "lactation": {
+     "en": "19mg",
+     "ar": "19 ملغ"
+    }
+   },
+   {
+    "age": {
+     "en": "19+ years",
+     "ar": "19 سنة فأكثر"
+    },
+    "male": {
+     "en": "15 mg",
+     "ar": "15 ملغ"
+    },
+    "female": {
+     "en": "15 mg",
+     "ar": "15 ملغ"
+    },
+    "pregnancy": {
+     "en": "15 mg",
+     "ar": "15 ملغ"
+    },
+    "lactation": {
+     "en": "19 mg",
+     "ar": "19 ملغ"
+    }
+   }
+  ],
+  "source": {
+   "label": "Vitamin E — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "Values for every life stage as published by the National Academies and reproduced by NIH ODS. An asterisk (*) marks an Adequate Intake (AI); values without one are RDAs. Pregnancy and lactation columns are shown only where the source reports them.",
+   "ar": "قيم جميع مراحل العمر كما نشرتها الأكاديميات الوطنية وأعاد مكتب المكملات الغذائية نشرها. وتشير العلامة (*) إلى المدخول الكافي (AI)، أما القيم بلا علامة فهي المدخول الموصى به (RDA). وتظهر أعمدة الحمل والإرضاع فقط حيث يوردها المصدر."
+  }
+ },
+ "ulTable": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "0–6 months",
+     "ar": "0–6 أشهر"
+    },
+    "male": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "female": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "female": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "200 mg",
+     "ar": "200 ملغ"
+    },
+    "female": {
+     "en": "200 mg",
+     "ar": "200 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "300 mg",
+     "ar": "300 ملغ"
+    },
+    "female": {
+     "en": "300 mg",
+     "ar": "300 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "600 mg",
+     "ar": "600 ملغ"
+    },
+    "female": {
+     "en": "600 mg",
+     "ar": "600 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "800 mg",
+     "ar": "800 ملغ"
+    },
+    "female": {
+     "en": "800 mg",
+     "ar": "800 ملغ"
+    },
+    "pregnancy": {
+     "en": "800 mg",
+     "ar": "800 ملغ"
+    },
+    "lactation": {
+     "en": "800 mg",
+     "ar": "800 ملغ"
+    }
+   },
+   {
+    "age": {
+     "en": "19+ years",
+     "ar": "19 سنة فأكثر"
+    },
+    "male": {
+     "en": "1,000 mg",
+     "ar": "1,000 ملغ"
+    },
+    "female": {
+     "en": "1,000 mg",
+     "ar": "1,000 ملغ"
+    },
+    "pregnancy": {
+     "en": "1,000 mg",
+     "ar": "1,000 ملغ"
+    },
+    "lactation": {
+     "en": "1,000 mg",
+     "ar": "1,000 ملغ"
+    }
+   }
+  ],
+  "source": {
+   "label": "Vitamin E — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminE-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
+   "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+  }
+ }
+}

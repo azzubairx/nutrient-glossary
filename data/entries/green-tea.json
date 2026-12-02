@@ -1,0 +1,54 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Green tea",
+  "ar": "مستخلص الشاي الأخضر"
+ },
+ "aliases": [
+  "Camellia sinensis",
+  "EGCG",
+  "شاي أخضر"
+ ],
+ "latin": "Camellia sinensis",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Rich in catechins (EGCG); studied for cardiometabolic and antioxidant support.",
+  "ar": "غني بالكاتيكين (EGCG)؛ يُدرس لصحة القلب والأيض."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Concentrated extracts contain caffeine unless decaffeinated; rare liver injury reported with extract pills.",
+   "ar": "تحتوي المستخلصات المركزة على الكافيين ما لم تكن منزوعة الكافيين؛ وسُجّلت إصابات كبدية نادرة مع كبسولات المستخلص.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/green-tea",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Brewed tea is very safe; concentrated green tea extract pills (especially on an empty stomach) have rare reports of liver injury and contain caffeine unless decaffeinated.",
+  "ar": "الشاي المغلي آمن جداً؛ أما كبسولات المستخلص المركزة، وخاصة على معدة فارغة، فقد ارتبطت بحالات نادرة لإصابة الكبد، وهي تحتوي كافيين ما لم تكن منزوعة الكافيين."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Green tea — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/green-tea",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

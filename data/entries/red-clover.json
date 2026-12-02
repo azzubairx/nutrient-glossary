@@ -1,0 +1,53 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Red clover",
+  "ar": "البرسيم الأحمر"
+ },
+ "aliases": [
+  "Trifolium pratense",
+  "برسيم أحمر"
+ ],
+ "latin": "Trifolium pratense",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Isoflavone-rich herb studied for menopause symptoms.",
+  "ar": "نبات غني بالأيزوفلافون يُدرس لأعراض سن اليأس."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Caution with anticoagulants and in hormone-sensitive conditions.",
+   "ar": "يُحذر مع مضادات التخثر وفي الحالات الحساسة للهرمونات.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/red-clover",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Caution with hormone-sensitive conditions and anticoagulants.",
+  "ar": "يُحذر مع الحالات الحساسة للهرمونات ومميعات الدم."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Red clover — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/red-clover",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

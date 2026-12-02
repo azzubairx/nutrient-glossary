@@ -1,0 +1,53 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Licorice root",
+  "ar": "عرق السوس"
+ },
+ "aliases": [
+  "Glycyrrhiza glabra",
+  "عرق سوس"
+ ],
+ "latin": "Glycyrrhiza glabra",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Used for soothing GI/throat irritation; DGL removes glycyrrhizin.",
+  "ar": "يُستخدم لتهدئة المعدة والحلق (النوع DGL منزوع الغليسيريزين)."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Glycyrrhizin can raise blood pressure and lower potassium; caution with antihypertensives, diuretics and digoxin.",
+   "ar": "قد يرفع الغليسيريزين ضغط الدم ويخفض البوتاسيوم؛ يُحذر مع أدوية الضغط والمدرات والديجوكسين.",
+   "sev": "high",
+   "url": "https://www.nccih.nih.gov/health/licorice-root",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Whole licorice (glycyrrhizin) raises blood pressure and drops potassium dangerously if overused.",
+  "ar": "عرق السوس الكامل (الغليسيريزين) يرفع ضغط الدم ويخفض البوتاسيوم بشكل خطير عند الإفراط، وخاصة لدى مرضى الضغط."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Licorice root — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/licorice-root",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

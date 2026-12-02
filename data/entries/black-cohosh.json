@@ -1,0 +1,59 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Black cohosh",
+  "ar": "الكوهوش الأسود"
+ },
+ "aliases": [
+  "Actaea racemosa",
+  "كوهوش أسود"
+ ],
+ "latin": "Cimicifuga racemosa",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied primarily for menopausal hot flashes and vasomotor symptoms.",
+  "ar": "يُدرس لتخفيف الهبات الساخنة وأعراض سن اليأس."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Rare liver injury reported; avoid combining with other hepatotoxic medicines.",
+   "ar": "سُجّلت إصابات كبدية نادرة؛ تُتجنب المشاركة مع أدوية أخرى سامة للكبد.",
+   "sev": "moderate",
+   "url": "https://ods.od.nih.gov/factsheets/BlackCohosh-HealthProfessional",
+   "src": "ods-prof"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Rare reports of liver injury; discontinue immediately if jaundice or dark urine appears. Caution in hormone-sensitive conditions.",
+  "ar": "سُجّلت حالات نادرة لإصابة الكبد؛ أوقفه فوراً عند ظهور اصفرار الجلد أو العينين أو تغيّر لون البول. يُحذر في الحالات الحساسة للهرمونات."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Black cohosh — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/BlackCohosh-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Black cohosh — NIH NCCIH overview",
+   "url": "https://www.nccih.nih.gov/health/black-cohosh",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

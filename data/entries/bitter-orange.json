@@ -1,0 +1,54 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Bitter orange",
+  "ar": "النارنج (البرتقال المر)"
+ },
+ "aliases": [
+  "Citrus aurantium",
+  "Synephrine",
+  "نارنج"
+ ],
+ "latin": "Citrus aurantium",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Promoted for weight loss (contains p-synephrine).",
+  "ar": "يُروج له لإنقاص الوزن (يحوي السينفرين)."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Can raise heart rate and blood pressure, especially with caffeine; caution with cardiovascular medicines.",
+   "ar": "قد يرفع نبض القلب والضغط، خاصة مع الكافيين؛ يُحذر مع أدوية القلب والأوعية.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/bitter-orange",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Can elevate heart rate and blood pressure, especially combined with caffeine; avoid in cardiovascular disease.",
+  "ar": "قد يرفع ضغط الدم ونبض القلب، خاصة مع الكافيين؛ يُتجنب في أمراض القلب والأوعية."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Bitter orange — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/bitter-orange",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

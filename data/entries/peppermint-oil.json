@@ -1,0 +1,45 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Peppermint oil",
+  "ar": "زيت النعناع الفلفلي"
+ },
+ "aliases": [
+  "Mentha piperita",
+  "نعناع"
+ ],
+ "latin": "Mentha × piperita",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Enteric-coated capsules show benefit for IBS abdominal cramps.",
+  "ar": "الكبسولات المغلفة معوياً تفيد في تقلصات القولون العصبي."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "Can worsen acid reflux (GERD) if not enteric-coated.",
+  "ar": "قد يزيد ارتجاع المريء إذا لم يكن مغلفاً معوياً."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Peppermint oil — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/peppermint-oil",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -1,0 +1,67 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Ashwagandha",
+  "ar": "الأشواغاندا"
+ },
+ "aliases": [
+  "Withania somnifera",
+  "Indian ginseng",
+  "أشواغاندا"
+ ],
+ "latin": "Withania somnifera",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Adaptogenic herb studied for stress resilience, mild anxiety, and sleep quality.",
+  "ar": "عشبة تكيفية تُدرس لتحسين المرونة أمام التوتر، وللقلق الخفيف وجودة النوم."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Caution with thyroid hormone replacement because the herb may raise thyroid hormone levels.",
+   "ar": "يُحذر مع أدوية الغدة الدرقية لأن العشبة قد ترفع مستويات هرمون الغدة.",
+   "sev": "moderate",
+   "url": "https://ods.od.nih.gov/factsheets/Ashwagandha-HealthProfessional",
+   "src": "ods-prof"
+  },
+  {
+   "en": "Caution with immunosuppressants in autoimmune disease and with other potentially hepatotoxic medicines.",
+   "ar": "يُحذر مع مثبطات المناعة في أمراض المناعة الذاتية ومع الأدوية الأخرى التي قد تضر الكبد.",
+   "sev": "moderate",
+   "url": "https://ods.od.nih.gov/factsheets/Ashwagandha-HealthProfessional",
+   "src": "ods-prof"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Avoid during pregnancy; use caution in autoimmune conditions, thyroid disorders, or liver disease (rare liver injury reports exist).",
+  "ar": "تُتجنب أثناء الحمل، ويُحذر استخدامها مع أمراض الغدة الدرقية أو المناعة الذاتية أو الكبد، فقد سُجّلت حالات نادرة لإصابة الكبد."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Ashwagandha — NIH ODS consumer fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Ashwagandha-Consumer",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Ashwagandha — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Ashwagandha-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

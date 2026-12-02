@@ -1,0 +1,61 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Garlic",
+  "ar": "الثوم"
+ },
+ "aliases": [
+  "Allium sativum",
+  "Allicin",
+  "ثوم"
+ ],
+ "latin": "Allium sativum",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied for modest blood pressure and cholesterol support.",
+  "ar": "يُدرس لدعم ضغط الدم والكوليسترول بشكل طفيف."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Concentrated garlic supplements may increase bleeding risk with anticoagulants and antiplatelets, and before surgery.",
+   "ar": "قد تزيد مكملات الثوم المركزة خطر النزيف مع مضادات التخثر ومضادات الصفائح وقبل الجراحة.",
+   "sev": "high",
+   "url": "https://www.nccih.nih.gov/health/garlic",
+   "src": "nccih-index"
+  },
+  {
+   "en": "May reduce plasma levels of some HIV protease inhibitors such as saquinavir.",
+   "ar": "قد تخفض مستويات بعض مثبطات البروتياز المستخدمة في فيروس نقص المناعة مثل الساكوينافير.",
+   "sev": "high",
+   "url": "https://www.nccih.nih.gov/health/garlic",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Concentrated supplements can increase bleeding risk before surgery or alongside blood thinners, and may reduce levels of some HIV protease inhibitors.",
+  "ar": "المكملات المركزة قد تزيد خطر النزيف قبل الجراحة أو مع مميعات الدم، وقد تخفض مستويات بعض أدوية فيروس نقص المناعة (مثبطات البروتياز)."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Garlic — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/garlic",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -1,0 +1,60 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Valerian",
+  "ar": "الناردين (الفاليريان)"
+ },
+ "aliases": [
+  "Valeriana officinalis",
+  "ناردين",
+  "فاليريان"
+ ],
+ "latin": "Valeriana officinalis",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Botanical traditionally used for sleep latency and mild nervous tension.",
+  "ar": "نبات تقليدي يُستخدم للمساعدة على النوم وتهدئة التوتر الخفيف."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Additive drowsiness with alcohol, benzodiazepines, antihistamines and sleep medicines.",
+   "ar": "نعاس مضاف مع الكحول والبنزوديازيبينات ومضادات الهيستامين وأدوية النوم.",
+   "sev": "moderate",
+   "url": "https://ods.od.nih.gov/factsheets/Valerian-HealthProfessional",
+   "src": "ods-prof"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Can cause additive drowsiness with alcohol, benzodiazepines, antihistamines, or sleep medications.",
+  "ar": "قد يضاعف النعاس مع الكحول أو المهدئات أو مضادات الهيستامين أو أدوية النوم."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Valerian — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Valerian-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Valerian — NIH NCCIH overview",
+   "url": "https://www.nccih.nih.gov/health/valerian",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -1,0 +1,53 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Chasteberry",
+  "ar": "كف مريم"
+ },
+ "aliases": [
+  "Vitex agnus-castus",
+  "كف مريم"
+ ],
+ "latin": "",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied for premenstrual syndrome (PMS) and cycle regularity.",
+  "ar": "يُدرس لمتلازمة ما قبل الحيض وتنظيم الدورة."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "May interfere with hormonal therapy, combined oral contraceptives and dopamine-related medicines.",
+   "ar": "قد يتداخل مع العلاج الهرموني وحبوب منع الحمل المركبة والأدوية المرتبطة بالدوبامين.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/chasteberry",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Affects dopamine/pituitary hormones; avoid with hormone therapy, birth control pills, or dopamine drugs.",
+  "ar": "يؤثر على الهرمونات والدوبامين؛ تجنبه مع الحبوب الهرمونية."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Chasteberry — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/chasteberry",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

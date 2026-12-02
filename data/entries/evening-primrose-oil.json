@@ -1,0 +1,53 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Evening primrose oil",
+  "ar": "زيت زهرة الربيع المسائية"
+ },
+ "aliases": [
+  "GLA",
+  "زهرة الربيع"
+ ],
+ "latin": "Oenothera biennis",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Source of gamma-linolenic acid (GLA) studied for eczema and breast pain.",
+  "ar": "مصدر لحمض GLA يُدرس للإكزيما وآلام الثدي."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Caution with anticoagulants and in seizure disorders.",
+   "ar": "يُحذر مع مضادات التخثر وفي اضطرابات الصرع.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/evening-primrose-oil",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Caution with blood thinners and seizure disorders.",
+  "ar": "يُحذر مع مميعات الدم أو الصرع."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Evening primrose oil — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/evening-primrose-oil",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -1,0 +1,53 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Berberine",
+  "ar": "البربارين"
+ },
+ "aliases": [
+  "Berberis",
+  "بربارين"
+ ],
+ "latin": "",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Plant alkaloid researched for blood glucose, lipid metabolism, and weight support.",
+  "ar": "مركب نباتي تُدرس فائدته في دعم مستويات السكر والدهون في الدم."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "May interact with cyclosporine and other CYP substrates, and add to diabetes and blood-pressure medicines (hypoglycaemia and hypotension risk).",
+   "ar": "قد يتداخل مع السيكلوسبورين وغيره من ركائز CYP، ويضيف إلى أدوية السكري والضغط (خطر نقص السكر وهبوط الضغط).",
+   "sev": "high",
+   "url": "https://www.nccih.nih.gov/health/berberine-and-weight-loss-what-you-need-to-know",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Can interact with CYP enzymes, cyclosporine, and diabetes/blood pressure medications (hypoglycemia risk). Avoid in pregnancy/breastfeeding.",
+  "ar": "قد يتداخل مع أدوية السكري والضغط وبعض مثبطات المناعة؛ يُمنع للحامل والمرضع."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Berberine — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/berberine-and-weight-loss-what-you-need-to-know",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#faf6ef"/>
+  <rect x="0" y="0" width="1200" height="10" fill="#b68a46"/>
+  <g opacity="0.5">
+    <circle cx="1040" cy="120" r="3" fill="#b68a46"/>
+    <circle cx="1090" cy="120" r="3" fill="#b68a46"/>
+    <circle cx="1140" cy="120" r="3" fill="#b68a46"/>
+    <circle cx="1040" cy="170" r="3" fill="#b68a46"/>
+    <circle cx="1090" cy="170" r="3" fill="#b68a46"/>
+    <circle cx="1140" cy="170" r="3" fill="#b68a46"/>
+    <circle cx="1040" cy="220" r="3" fill="#b68a46"/>
+    <circle cx="1090" cy="220" r="3" fill="#b68a46"/>
+    <circle cx="1140" cy="220" r="3" fill="#b68a46"/>
+  </g>
+  <circle cx="930" cy="315" r="190" fill="#24453a"/>
+  <circle cx="930" cy="315" r="158" fill="none" stroke="#eadfc4" stroke-opacity="0.32" stroke-width="3"/>
+  <text x="930" y="400" text-anchor="middle" font-family="Liberation Serif, Georgia, serif" font-size="260" font-weight="700" fill="#eadfc4">N</text>
+  <text x="90" y="138" font-family="Liberation Sans, Arial, sans-serif" font-size="19" letter-spacing="4" font-weight="700" fill="#8a5f24">INDEPENDENT · BILINGUAL · NON-COMMERCIAL</text>
+  <text x="86" y="255" font-family="Liberation Serif, Georgia, serif" font-size="78" font-weight="700" fill="#24453a">The Nutrient</text>
+  <text x="86" y="340" font-family="Liberation Serif, Georgia, serif" font-size="78" font-weight="700" fill="#24453a">Glossary</text>
+  <text x="90" y="410" font-family="Liberation Sans, Arial, sans-serif" font-size="26" fill="#636b5f">Vitamins, minerals and herbs, with RDA/AI values,</text>
+  <text x="90" y="448" font-family="Liberation Sans, Arial, sans-serif" font-size="26" fill="#636b5f">upper limits, documented interactions and</text>
+  <text x="90" y="486" font-family="Liberation Sans, Arial, sans-serif" font-size="26" fill="#636b5f">named government sources.</text>
+  <line x1="90" y1="538" x2="250" y2="538" stroke="#b68a46" stroke-width="3"/>
+  <text x="90" y="584" font-family="Liberation Sans, Arial, sans-serif" font-size="22" font-weight="700" fill="#24453a">azzubair.ly/nutrient-glossary</text>
+  <text x="930" y="558" text-anchor="middle" font-family="Liberation Sans, Arial, sans-serif" font-size="20" letter-spacing="3" fill="#636b5f">EN · AR</text>
+</svg>

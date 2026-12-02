@@ -1,0 +1,54 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Soy",
+  "ar": "الصويا (الأيزوفلافون)"
+ },
+ "aliases": [
+  "Glycine max",
+  "Isoflavones",
+  "صويا"
+ ],
+ "latin": "Glycine max",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Source of phytoestrogens studied for menopausal hot flashes and cholesterol.",
+  "ar": "مصدر للفيتواستروجين يُدرس لأعراض سن اليأس والكوليسترول."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Consult the treating oncologist before concentrated isoflavone supplements in hormone-receptor-positive breast cancer.",
+   "ar": "استشر طبيب الأورام قبل مكملات الأيزوفلافون المركزة في سرطان الثدي الإيجابي لمستقبلات الهرمون.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/soy",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Whole soy foods are safe; consult an oncologist before concentrated isoflavone pills in hormone-receptor-positive breast cancer.",
+  "ar": "أغذية الصويا الكاملة آمنة؛ استشر الطبيب قبل حبوب الأيزوفلافون المركزة."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Soy — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/soy",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

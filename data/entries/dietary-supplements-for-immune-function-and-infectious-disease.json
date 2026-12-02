@@ -1,0 +1,38 @@
+{
+ "category": "Topic",
+ "name": {
+  "en": "Dietary supplements for immune function and infectious disease",
+  "ar": "مكملات المناعة والأمراض المعدية"
+ },
+ "aliases": [],
+ "classification": {
+  "en": "Reference topic",
+  "ar": "موضوع مرجعي"
+ },
+ "role": {
+  "en": "Reviews vitamins C & D, zinc, elderberry, andrographis, ginseng, NAC, and probiotics for immunity.",
+  "ar": "يراجع دور فيتامين سي وفيتامين د والزنك والبيلسان والأندروغرافيس والجنسنغ وNAC والبروبيوتيك في المناعة."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": null,
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Dietary supplements for immune function and infectious disease — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/ImmuneFunction-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

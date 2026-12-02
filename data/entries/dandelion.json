@@ -1,0 +1,52 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Dandelion",
+  "ar": "الهندباء"
+ },
+ "aliases": [
+  "هندباء"
+ ],
+ "latin": "Taraxacum officinale",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Leaves act as mild diuretic; root traditionally used for digestion.",
+  "ar": "الأوراق مدرة خفيفة للبول والجذر للهضم."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Caution with diuretics and lithium.",
+   "ar": "يُحذر مع مدرات البول والليثيوم.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/dandelion",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Caution with diuretics, lithium, or ragweed allergies.",
+  "ar": "يُحذر مع مدرات البول أو الليثيوم أو حساسية عائلة الأقحوان."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Dandelion — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/dandelion",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

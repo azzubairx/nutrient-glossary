@@ -1,0 +1,45 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Horse chestnut",
+  "ar": "كستناء الحصان"
+ },
+ "aliases": [
+  "Aescin",
+  "كستناء الحصان"
+ ],
+ "latin": "Aesculus hippocastanum",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Seed extract (standardized escin) studied for chronic venous insufficiency/leg swelling.",
+  "ar": "مستخلص البذور يُدرس لقصور الأوردة وتورم الساقين."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "Raw seeds/bark are poisonous (esculin); only escin-standardized seed extracts without esculin are safe.",
+  "ar": "البذور النيئة سامة؛ استخدم فقط المستخلصات القياسية الخالية من الإسكولين."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Horse chestnut — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/horse-chestnut",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

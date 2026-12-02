@@ -1,0 +1,57 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Flaxseed",
+  "ar": "بذور الكتان"
+ },
+ "aliases": [
+  "Linum usitatissimum",
+  "ALA",
+  "بذور الكتان"
+ ],
+ "latin": "Linum usitatissimum",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Source of soluble fiber, lignans, and plant omega-3 (ALA).",
+  "ar": "مصدر للألياف والليغنان وأوميغا-3 النباتي (ALA)."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": {
+  "en": "Grinding whole seeds improves access to nutrients; take with plenty of water.",
+  "ar": "طحن البذور الكاملة يحسّن الاستفادة من المغذيات؛ وتُؤخذ مع ماء وفير."
+ },
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Separate from oral medicines by 1–2 hours because the fibre can slow absorption.",
+   "ar": "يُفصل عن الأدوية الفموية بساعة إلى ساعتين لأن الألياف قد تبطئ الامتصاص.",
+   "sev": "info",
+   "url": "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Grind whole seeds to absorb nutrients; drink plenty of water and separate from oral medications by 1–2 hours.",
+  "ar": "تُطحن البذور للاستفادة منها، وتُؤخذ مع ماء وفير، وتُفصل عن الأدوية الفموية بساعة إلى ساعتين."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Flaxseed — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -1,0 +1,44 @@
+{
+ "category": "Topic",
+ "name": {
+  "en": "Dietary supplements for exercise and athletic performance",
+  "ar": "مكملات الرياضة والأداء البدني"
+ },
+ "aliases": [],
+ "classification": {
+  "en": "Reference topic",
+  "ar": "موضوع مرجعي"
+ },
+ "role": {
+  "en": "Evidence review covering creatine, caffeine, protein, beta-alanine, HMB, beetroot/nitrate, and safety.",
+  "ar": "مراجعة للأدلة تشمل الكرياتين والكافيين والبروتين وبيتا ألانين وHMB والنترات (الشوندر)، مع تقييم السلامة."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": null,
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Dietary supplements for exercise and athletic performance — NIH ODS consumer fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-Consumer",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Dietary supplements for exercise and athletic performance — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/ExerciseAndAthleticPerformance-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

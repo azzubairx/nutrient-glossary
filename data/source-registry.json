@@ -1,0 +1,27 @@
+{
+ "ods-dri": {
+  "name": "NIH Office of Dietary Supplements — Nutrient Recommendations and Databases (DRI)",
+  "nameAr": "المعهد الوطني للصحة — مكتب المكملات الغذائية: توصيات المغذيات وقواعد البيانات",
+  "url": "https://ods.od.nih.gov/HealthInformation/nutrientrecommendations.aspx"
+ },
+ "ods-prof": {
+  "name": "NIH ODS professional fact sheet",
+  "nameAr": "نشرة NIH ODS للمختصين",
+  "url": "https://ods.od.nih.gov/factsheets/list-all/"
+ },
+ "nccih-index": {
+  "name": "NIH NCCIH — Herbs at a Glance",
+  "nameAr": "المركز الوطني للصحة التكميلية والتكاملية: الأعشاب في لمحة",
+  "url": "https://www.nccih.nih.gov/health/herbsataglance"
+ },
+ "medlineplus-index": {
+  "name": "MedlinePlus — Herbs and Supplements",
+  "nameAr": "ميدلاين بلس: الأعشاب والمكملات",
+  "url": "https://medlineplus.gov/druginfo/herb_All.html"
+ },
+ "dsld": {
+  "name": "NIH Dietary Supplement Label Database (DSLD)",
+  "nameAr": "قاعدة بيانات ملصقات المكملات الغذائية التابعة للمعهد الوطني للصحة",
+  "url": "https://dsld.od.nih.gov/"
+ }
+}

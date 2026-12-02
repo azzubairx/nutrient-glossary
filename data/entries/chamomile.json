@@ -1,0 +1,45 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Chamomile",
+  "ar": "البابونج"
+ },
+ "aliases": [
+  "Matricaria recutita",
+  "بابونج"
+ ],
+ "latin": "",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Traditionally used for mild sleep, anxiety, and digestive comfort.",
+  "ar": "يُستخدم تقليدياً للاسترخاء والهضم والنوم الخفيف."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "May trigger reactions in people allergic to ragweed/daisy family.",
+  "ar": "قد يسبب حساسية لمن يتحسس من عائلة الأقحوان."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Chamomile — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/chamomile",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -1,0 +1,44 @@
+{
+ "category": "Topic",
+ "name": {
+  "en": "Dietary supplements for weight loss",
+  "ar": "مكملات إنقاص الوزن"
+ },
+ "aliases": [],
+ "classification": {
+  "en": "Reference topic",
+  "ar": "موضوع مرجعي"
+ },
+ "role": {
+  "en": "Critical review of green tea extract, green coffee bean, garcinia, bitter orange, and adulteration risks.",
+  "ar": "تقييم علمي لمستخلص الشاي الأخضر، القهوة الخضراء، الغارسينيا، ومخاطر الغش الدوائي."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": null,
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Dietary supplements for weight loss — NIH ODS consumer fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/WeightLoss-Consumer",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Dietary supplements for weight loss — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/WeightLoss-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

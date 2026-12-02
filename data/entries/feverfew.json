@@ -1,0 +1,44 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Feverfew",
+  "ar": "أقحوان زهرة الحمى"
+ },
+ "aliases": [
+  "Parthenolide"
+ ],
+ "latin": "Tanacetum parthenium",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied for migraine prevention.",
+  "ar": "يُدرس للوقاية من الصداع النصفي."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "Do not stop abruptly after prolonged use (rebound headaches); avoid in pregnancy.",
+  "ar": "تجنب إيقافه فجأة بعد استخدام طويل، ويُمنع للحامل."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Feverfew — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/feverfew",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

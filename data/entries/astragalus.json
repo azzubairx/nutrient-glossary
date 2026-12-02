@@ -1,0 +1,52 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Astragalus",
+  "ar": "القتاد (الأستراغالوس)"
+ },
+ "aliases": [
+  "أستراغالوس"
+ ],
+ "latin": "Astragalus membranaceus",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Traditional Chinese herb studied for immune and fatigue support.",
+  "ar": "عشبة تقليدية تُدرس لدعم المناعة."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "May interact with immunosuppressant medicines.",
+   "ar": "قد يتداخل مع الأدوية المثبطة للمناعة.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/astragalus",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "May interact with immunosuppressant medications.",
+  "ar": "قد يتعارض مع الأدوية المثبطة للمناعة."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Astragalus — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/astragalus",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

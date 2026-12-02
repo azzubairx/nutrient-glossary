@@ -1,0 +1,52 @@
+{
+ "category": "Other",
+ "name": {
+  "en": "Multivitamin/mineral supplements",
+  "ar": "الفيتامينات والمعادن المتعددة (MVM)"
+ },
+ "aliases": [
+  "Multivitamin",
+  "MVM",
+  "Prenatal",
+  "ملتي فيتامين"
+ ],
+ "classification": {
+  "en": "Vitamin-like nutrient / supplement group",
+  "ar": "مغذٍ شبيه بالفيتامين / مجموعة مكملات"
+ },
+ "role": {
+  "en": "A broad supplement used to fill gaps when diet is restricted, during pregnancy, in older age or when absorption is poor. No single RDA or UL applies to the product as a whole; each nutrient in the formula is measured against its own limit.",
+  "ar": "مكمل شامل يُستخدم لسد الفجوات عندما يكون النظام الغذائي محدوداً، أو أثناء الحمل، أو في الكبر، أو عند سوء الامتصاص. ولا تنطبق على المنتج ككل جرعة موصى بها أو حد أعلى واحد؛ بل يُقاس كل عنصر في التركيبة مقابل حده الخاص."
+ },
+ "foods": {
+  "en": "Whole-food variety remains the primary foundation.",
+  "ar": "التنوع الغذائي الطبيعي يبقى الأساس."
+ },
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": null,
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Multivitamin/mineral supplements — NIH ODS consumer fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/MVMS-Consumer",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Multivitamin/mineral supplements — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/MVMS-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17",
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null
+}

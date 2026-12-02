@@ -1,0 +1,66 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "St. John's wort",
+  "ar": "عشبة سانت جون (القديس يوحنا)"
+ },
+ "aliases": [
+  "Hypericum perforatum",
+  "سانت جون"
+ ],
+ "latin": "Hypericum perforatum",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied for mild-to-moderate depressive symptoms.",
+  "ar": "تُدرس لأعراض الاكتئاب الخفيف إلى المتوسط."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Strong CYP3A4 and P-glycoprotein induction lowers levels of combined oral contraceptives, anticoagulants, transplant immunosuppressants and some HIV medicines; efficacy can be lost.",
+   "ar": "يؤدي تحريض إنزيم CYP3A4 والبروتين P-glycoprotein بقوة إلى خفض مستويات حبوب منع الحمل المركبة ومضادات التخثر ومثبطات المناعة المستخدمة في الزراعة وبعض أدوية فيروس نقص المناعة؛ وقد تُفقد الفعالية.",
+   "sev": "high",
+   "url": "https://www.nccih.nih.gov/health/st-johns-wort",
+   "src": "nccih-index"
+  },
+  {
+   "en": "Serotonergic antidepressants (SSRIs, SNRIs, triptans) can precipitate serotonin syndrome.",
+   "ar": "قد تسبب مضادات الاكتئاب السيروتونينية (SSRIs وSNRIs والتريبتانات) متلازمة السيروتونين.",
+   "sev": "high",
+   "url": "https://www.nccih.nih.gov/health/st-johns-wort",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "MAJOR DRUG INTERACTION: Strongly induces CYP3A4 & P-gp, dangerously lowering levels of birth control pills, blood thinners, transplant drugs, HIV meds, and causing serotonin syndrome with SSRIs.",
+  "ar": "تحذير دوائي شديد: تقلل فعالية أدوية كثيرة (حبوب منع الحمل، مميعات الدم، أدوية القلب والزراعة) وقد تسبب متلازمة السيروتونين مع مضادات الاكتئاب."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "St. John's wort — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/st-johns-wort",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  },
+  {
+   "label": "St. John's wort — NIH NCCIH in-depth page",
+   "url": "https://www.nccih.nih.gov/health/st-johns-wort-and-depression-in-depth",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

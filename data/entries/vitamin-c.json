@@ -1,0 +1,457 @@
+{
+ "category": "Vitamin",
+ "name": {
+  "en": "Vitamin C",
+  "ar": "فيتامين سي (حمض الأسكوربيك)"
+ },
+ "aliases": [
+  "Ascorbic acid",
+  "حمض الأسكوربيك",
+  "فيتامين ج"
+ ],
+ "classification": {
+  "en": "Water-soluble vitamin",
+  "ar": "فيتامين ذائب في الماء"
+ },
+ "role": {
+  "en": "Water-soluble antioxidant; required for collagen synthesis, wound healing, immune cells, and non-heme iron absorption.",
+  "ar": "مضاد أكسدة أساسي؛ ضروري لتصنيع الكولاجين والتئام الجروح ودعم المناعة وتعزيز امتصاص الحديد النباتي."
+ },
+ "foods": {
+  "en": "Bell peppers, citrus fruits, kiwi, strawberries, broccoli, tomatoes.",
+  "ar": "الفلفل الرومي، الحمضيات، الكيوي، الفراولة، البروكلي، الطماطم."
+ },
+ "enhance": {
+  "en": "Enhances absorption of non-heme (plant and supplemental) iron.",
+  "ar": "يعزز امتصاص الحديد غير الهيمي (non-heme) النباتي والمكمل."
+ },
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "High doses can interfere with glucose and fecal occult-blood tests.",
+   "ar": "قد تتداخل الجرعات العالية مع تحاليل الجلوكوز والدم الخفي في البراز.",
+   "sev": "info",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional"
+  }
+ ],
+ "deficiency": {
+  "en": "Scurvy: bleeding gums, bruising, poor wound healing and anemia.",
+  "ar": "الإسقربوط (scurvy): نزيف اللثة والكدمات وبطء شفاء الجروح وفقر الدم."
+ },
+ "excess": {
+  "en": "GI upset and diarrhoea; high doses may increase kidney-stone risk. UL 2,000 mg.",
+  "ar": "اضطراب الهضم والإسهال؛ وقد تزيد الجرعات العالية خطر حصى الكلى. الحد الأعلى 2,000 ملغ."
+ },
+ "conflicts": [],
+ "unverified": [
+  {
+   "en": "The clinical relevance of high-dose antioxidant supplementation during chemotherapy or radiotherapy is not established in the cited source.",
+   "ar": "لم يثبت في المصدر المستشهد به المعنى السريري لجرعات مضادات الأكسدة العالية أثناء العلاج الكيميائي أو الإشعاعي."
+  }
+ ],
+ "sources": [
+  {
+   "label": "Vitamin C — NIH ODS consumer fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminC-Consumer",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Vitamin C — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17",
+ "rda": {
+  "en": "90 mg (M) / 75 mg (F) (+35 mg smokers)",
+  "ar": "90 ملغ (رجال) / 75 ملغ (نساء) + 35 ملغ للمدخنين"
+ },
+ "ul": {
+  "en": "2,000 mg",
+  "ar": "2,000 ملغ"
+ },
+ "dri": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "0–6 months",
+     "ar": "0–6 أشهر"
+    },
+    "male": {
+     "en": "40 mg*",
+     "ar": "40 ملغ*"
+    },
+    "female": {
+     "en": "40 mg*",
+     "ar": "40 ملغ*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "50 mg*",
+     "ar": "50 ملغ*"
+    },
+    "female": {
+     "en": "50 mg*",
+     "ar": "50 ملغ*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "15 mg",
+     "ar": "15 ملغ"
+    },
+    "female": {
+     "en": "15 mg",
+     "ar": "15 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "25 mg",
+     "ar": "25 ملغ"
+    },
+    "female": {
+     "en": "25 mg",
+     "ar": "25 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "45 mg",
+     "ar": "45 ملغ"
+    },
+    "female": {
+     "en": "45 mg",
+     "ar": "45 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "75 mg",
+     "ar": "75 ملغ"
+    },
+    "female": {
+     "en": "65 mg",
+     "ar": "65 ملغ"
+    },
+    "pregnancy": {
+     "en": "80 mg",
+     "ar": "80 ملغ"
+    },
+    "lactation": {
+     "en": "115 mg",
+     "ar": "115 ملغ"
+    }
+   },
+   {
+    "age": {
+     "en": "19+ years",
+     "ar": "19 سنة فأكثر"
+    },
+    "male": {
+     "en": "90 mg",
+     "ar": "90 ملغ"
+    },
+    "female": {
+     "en": "75 mg",
+     "ar": "75 ملغ"
+    },
+    "pregnancy": {
+     "en": "85 mg",
+     "ar": "85 ملغ"
+    },
+    "lactation": {
+     "en": "120 mg",
+     "ar": "120 ملغ"
+    }
+   }
+  ],
+  "source": {
+   "label": "Vitamin C — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "Values for every life stage as published by the National Academies and reproduced by NIH ODS. An asterisk (*) marks an Adequate Intake (AI); values without one are RDAs. Pregnancy and lactation columns are shown only where the source reports them.",
+   "ar": "قيم جميع مراحل العمر كما نشرتها الأكاديميات الوطنية وأعاد مكتب المكملات الغذائية نشرها. وتشير العلامة (*) إلى المدخول الكافي (AI)، أما القيم بلا علامة فهي المدخول الموصى به (RDA). وتظهر أعمدة الحمل والإرضاع فقط حيث يوردها المصدر."
+  }
+ },
+ "ulTable": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "0–6 months",
+     "ar": "0–6 أشهر"
+    },
+    "male": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "female": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "female": {
+     "en": "Not possible to establish*",
+     "ar": "لا يمكن تحديده*"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "400 mg",
+     "ar": "400 ملغ"
+    },
+    "female": {
+     "en": "400 mg",
+     "ar": "400 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "650 mg",
+     "ar": "650 ملغ"
+    },
+    "female": {
+     "en": "650 mg",
+     "ar": "650 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "1,200 mg",
+     "ar": "1,200 ملغ"
+    },
+    "female": {
+     "en": "1,200 mg",
+     "ar": "1,200 ملغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "1,800 mg",
+     "ar": "1,800 ملغ"
+    },
+    "female": {
+     "en": "1,800 mg",
+     "ar": "1,800 ملغ"
+    },
+    "pregnancy": {
+     "en": "1,800 mg",
+     "ar": "1,800 ملغ"
+    },
+    "lactation": {
+     "en": "1,800 mg",
+     "ar": "1,800 ملغ"
+    }
+   },
+   {
+    "age": {
+     "en": "19+ years",
+     "ar": "19 سنة فأكثر"
+    },
+    "male": {
+     "en": "2,000 mg",
+     "ar": "2,000 ملغ"
+    },
+    "female": {
+     "en": "2,000 mg",
+     "ar": "2,000 ملغ"
+    },
+    "pregnancy": {
+     "en": "2,000 mg",
+     "ar": "2,000 ملغ"
+    },
+    "lactation": {
+     "en": "2,000 mg",
+     "ar": "2,000 ملغ"
+    }
+   }
+  ],
+  "source": {
+   "label": "Vitamin C — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/VitaminC-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "The UL is the highest daily intake unlikely to cause adverse health effects in almost all people; it applies to total intake from food, water and supplements unless the ODS sheet states otherwise. An asterisk in a UL cell means the source could not establish a UL from the available data.",
+   "ar": "الحد الأعلى هو أعلى مدخول يومي يُرجَّح ألا يسبب آثاراً ضارة لدى جميع الأشخاص تقريباً؛ وينطبق على مجموع المدخول من الغذاء والماء والمكملات ما لم تذكر صحيفة مكتب المكملات الغذائية خلاف ذلك. وتشير العلامة (*) في خلية الحد الأعلى إلى أن المصدر لم يتمكن من تحديد حد أعلى من البيانات المتاحة."
+  }
+ }
+}

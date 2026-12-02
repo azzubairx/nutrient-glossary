@@ -1,4 +1,4 @@
-/* Generated from NIH ODS, NCCIH and MedlinePlus data. Accessed 2026-11-17. */
+/* Generated from data/ by scripts/build-data.js — do not edit by hand. */
 window.NG_DATA = {
  "meta": {
   "title": {
@@ -29,6 +29,11 @@ window.NG_DATA = {
    "name": "NIH Office of Dietary Supplements — Nutrient Recommendations and Databases (DRI)",
    "nameAr": "المعهد الوطني للصحة — مكتب المكملات الغذائية: توصيات المغذيات وقواعد البيانات",
    "url": "https://ods.od.nih.gov/HealthInformation/nutrientrecommendations.aspx"
+  },
+  "ods-prof": {
+   "name": "NIH ODS professional fact sheet",
+   "nameAr": "نشرة NIH ODS للمختصين",
+   "url": "https://ods.od.nih.gov/factsheets/list-all/"
   },
   "nccih-index": {
    "name": "NIH NCCIH — Herbs at a Glance",
@@ -11749,13 +11754,15 @@ window.NG_DATA = {
      "en": "Caution with thyroid hormone replacement because the herb may raise thyroid hormone levels.",
      "ar": "يُحذر مع أدوية الغدة الدرقية لأن العشبة قد ترفع مستويات هرمون الغدة.",
      "sev": "moderate",
-     "url": "https://ods.od.nih.gov/factsheets/Ashwagandha-HealthProfessional"
+     "url": "https://ods.od.nih.gov/factsheets/Ashwagandha-HealthProfessional",
+     "src": "ods-prof"
     },
     {
      "en": "Caution with immunosuppressants in autoimmune disease and with other potentially hepatotoxic medicines.",
      "ar": "يُحذر مع مثبطات المناعة في أمراض المناعة الذاتية ومع الأدوية الأخرى التي قد تضر الكبد.",
      "sev": "moderate",
-     "url": "https://ods.od.nih.gov/factsheets/Ashwagandha-HealthProfessional"
+     "url": "https://ods.od.nih.gov/factsheets/Ashwagandha-HealthProfessional",
+     "src": "ods-prof"
     }
    ],
    "deficiency": null,
@@ -11813,7 +11820,8 @@ window.NG_DATA = {
      "en": "Rare liver injury reported; avoid combining with other hepatotoxic medicines.",
      "ar": "سُجّلت إصابات كبدية نادرة؛ تُتجنب المشاركة مع أدوية أخرى سامة للكبد.",
      "sev": "moderate",
-     "url": "https://ods.od.nih.gov/factsheets/BlackCohosh-HealthProfessional"
+     "url": "https://ods.od.nih.gov/factsheets/BlackCohosh-HealthProfessional",
+     "src": "ods-prof"
     }
    ],
    "deficiency": null,
@@ -11872,7 +11880,8 @@ window.NG_DATA = {
      "en": "Additive drowsiness with alcohol, benzodiazepines, antihistamines and sleep medicines.",
      "ar": "نعاس مضاف مع الكحول والبنزوديازيبينات ومضادات الهيستامين وأدوية النوم.",
      "sev": "moderate",
-     "url": "https://ods.od.nih.gov/factsheets/Valerian-HealthProfessional"
+     "url": "https://ods.od.nih.gov/factsheets/Valerian-HealthProfessional",
+     "src": "ods-prof"
     }
    ],
    "deficiency": null,
@@ -11973,7 +11982,8 @@ window.NG_DATA = {
      "en": "Vitamin K content may reduce warfarin effect.",
      "ar": "قد يقلل محتوى فيتامين ك من تأثير الوارفارين.",
      "sev": "moderate",
-     "url": "https://medlineplus.gov/druginfo/herb_All.html"
+     "url": "https://medlineplus.gov/druginfo/herb_All.html",
+     "src": "medlineplus-index"
     }
    ],
    "deficiency": null,
@@ -12025,7 +12035,8 @@ window.NG_DATA = {
      "en": "Oral whole-leaf extract can cause electrolyte loss; caution with diuretics and digoxin.",
      "ar": "قد يسبب مستخلص الورقة الكاملة الفموي فقدان أملاح؛ يُحذر مع المدرات والديجوكسين.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/aloe-vera"
+     "url": "https://www.nccih.nih.gov/health/aloe-vera",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -12076,7 +12087,8 @@ window.NG_DATA = {
      "en": "May interact with immunosuppressant medicines.",
      "ar": "قد يتداخل مع الأدوية المثبطة للمناعة.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/astragalus"
+     "url": "https://www.nccih.nih.gov/health/astragalus",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -12127,7 +12139,8 @@ window.NG_DATA = {
      "en": "May interact with warfarin; can cause anaphylaxis in pollen- or bee-allergic people.",
      "ar": "قد يتداخل مع الوارفارين؛ وقد يسبب صدمة تحسسية لمن يتحسس من حبوب اللقاح أو النحل.",
      "sev": "high",
-     "url": "https://medlineplus.gov/druginfo/herb_All.html"
+     "url": "https://medlineplus.gov/druginfo/herb_All.html",
+     "src": "medlineplus-index"
     }
    ],
    "deficiency": null,
@@ -12179,7 +12192,8 @@ window.NG_DATA = {
      "en": "May interact with cyclosporine and other CYP substrates, and add to diabetes and blood-pressure medicines (hypoglycaemia and hypotension risk).",
      "ar": "قد يتداخل مع السيكلوسبورين وغيره من ركائز CYP، ويضيف إلى أدوية السكري والضغط (خطر نقص السكر وهبوط الضغط).",
      "sev": "high",
-     "url": "https://www.nccih.nih.gov/health/berberine-and-weight-loss-what-you-need-to-know"
+     "url": "https://www.nccih.nih.gov/health/berberine-and-weight-loss-what-you-need-to-know",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -12276,7 +12290,8 @@ window.NG_DATA = {
      "en": "Can raise heart rate and blood pressure, especially with caffeine; caution with cardiovascular medicines.",
      "ar": "قد يرفع نبض القلب والضغط، خاصة مع الكافيين؛ يُحذر مع أدوية القلب والأوعية.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/bitter-orange"
+     "url": "https://www.nccih.nih.gov/health/bitter-orange",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -12328,7 +12343,8 @@ window.NG_DATA = {
      "en": "May increase bleeding risk with anticoagulants and increase absorption of some antibiotics.",
      "ar": "قد يزيد خطر النزيف مع مضادات التخثر ويزيد امتصاص بعض المضادات الحيوية.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/bromelain"
+     "url": "https://www.nccih.nih.gov/health/bromelain",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -12423,7 +12439,8 @@ window.NG_DATA = {
      "en": "May interact with blood-pressure medicines, anticoagulants and immunosuppressants.",
      "ar": "قد يتداخل مع أدوية الضغط ومضادات التخثر ومثبطات المناعة.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/cats-claw"
+     "url": "https://www.nccih.nih.gov/health/cats-claw",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -12520,7 +12537,8 @@ window.NG_DATA = {
      "en": "May interfere with hormonal therapy, combined oral contraceptives and dopamine-related medicines.",
      "ar": "قد يتداخل مع العلاج الهرموني وحبوب منع الحمل المركبة والأدوية المرتبطة بالدوبامين.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/chasteberry"
+     "url": "https://www.nccih.nih.gov/health/chasteberry",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -12572,7 +12590,8 @@ window.NG_DATA = {
      "en": "Cassia cinnamon is high in coumarin, which can stress the liver in high supplement doses.",
      "ar": "تحتوي قرفة الكاسيا على نسبة عالية من الكومارين الذي قد يرهق الكبد بجرعات المكملات العالية.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/cinnamon"
+     "url": "https://www.nccih.nih.gov/health/cinnamon",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -12668,7 +12687,8 @@ window.NG_DATA = {
      "en": "Caution with diuretics and lithium.",
      "ar": "يُحذر مع مدرات البول والليثيوم.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/dandelion"
+     "url": "https://www.nccih.nih.gov/health/dandelion",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -12810,7 +12830,8 @@ window.NG_DATA = {
      "en": "Caution with anticoagulants and in seizure disorders.",
      "ar": "يُحذر مع مضادات التخثر وفي اضطرابات الصرع.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/evening-primrose-oil"
+     "url": "https://www.nccih.nih.gov/health/evening-primrose-oil",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -12862,7 +12883,8 @@ window.NG_DATA = {
      "en": "May lower blood glucose and interact with diabetes medicines and warfarin.",
      "ar": "قد تخفض سكر الدم وتتداخل مع أدوية السكري والوارفارين.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/fenugreek"
+     "url": "https://www.nccih.nih.gov/health/fenugreek",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -12962,7 +12984,8 @@ window.NG_DATA = {
      "en": "Separate from oral medicines by 1–2 hours because the fibre can slow absorption.",
      "ar": "يُفصل عن الأدوية الفموية بساعة إلى ساعتين لأن الألياف قد تبطئ الامتصاص.",
      "sev": "info",
-     "url": "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil"
+     "url": "https://www.nccih.nih.gov/health/flaxseed-and-flaxseed-oil",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -13015,13 +13038,15 @@ window.NG_DATA = {
      "en": "Concentrated garlic supplements may increase bleeding risk with anticoagulants and antiplatelets, and before surgery.",
      "ar": "قد تزيد مكملات الثوم المركزة خطر النزيف مع مضادات التخثر ومضادات الصفائح وقبل الجراحة.",
      "sev": "high",
-     "url": "https://www.nccih.nih.gov/health/garlic"
+     "url": "https://www.nccih.nih.gov/health/garlic",
+     "src": "nccih-index"
     },
     {
      "en": "May reduce plasma levels of some HIV protease inhibitors such as saquinavir.",
      "ar": "قد تخفض مستويات بعض مثبطات البروتياز المستخدمة في فيروس نقص المناعة مثل الساكوينافير.",
      "sev": "high",
-     "url": "https://www.nccih.nih.gov/health/garlic"
+     "url": "https://www.nccih.nih.gov/health/garlic",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -13073,7 +13098,8 @@ window.NG_DATA = {
      "en": "High supplemental doses may mildly inhibit platelet aggregation; caution with anticoagulants.",
      "ar": "قد تثبط الجرعات المكملة العالية تجمع الصفائح بشكل خفيف؛ يُحذر مع مضادات التخثر.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/ginger"
+     "url": "https://www.nccih.nih.gov/health/ginger",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -13125,7 +13151,8 @@ window.NG_DATA = {
      "en": "Anticoagulants and antiplatelet drugs (warfarin, aspirin, clopidogrel) may increase bleeding risk.",
      "ar": "قد تزيد مضادات التخثر ومضادات الصفائح (الوارفارين والأسبرين والكلوبيدوغريل) خطر النزيف.",
      "sev": "high",
-     "url": "https://www.nccih.nih.gov/health/ginkgo"
+     "url": "https://www.nccih.nih.gov/health/ginkgo",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -13177,13 +13204,15 @@ window.NG_DATA = {
      "en": "May interact with warfarin and with blood-glucose-lowering medicines.",
      "ar": "قد يتداخل مع الوارفارين ومع أدوية خفض سكر الدم.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/asian-ginseng"
+     "url": "https://www.nccih.nih.gov/health/asian-ginseng",
+     "src": "nccih-index"
     },
     {
      "en": "Can add to the effects of stimulants and cause insomnia.",
      "ar": "قد يضيف إلى تأثير المنبهات ويسبب الأرق.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/asian-ginseng"
+     "url": "https://www.nccih.nih.gov/health/asian-ginseng",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -13235,7 +13264,8 @@ window.NG_DATA = {
      "en": "Inhibits CYP2D6 and CYP3A4, potentially raising levels of many prescription medicines.",
      "ar": "يثبط إنزيمي CYP2D6 وCYP3A4، وقد يرفع مستويات أدوية موصوفة كثيرة.",
      "sev": "high",
-     "url": "https://www.nccih.nih.gov/health/goldenseal"
+     "url": "https://www.nccih.nih.gov/health/goldenseal",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -13287,7 +13317,8 @@ window.NG_DATA = {
      "en": "May enhance the effects of blood-pressure medicines and anticoagulants.",
      "ar": "قد يعزز تأثير أدوية الضغط ومضادات التخثر.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/grape-seed-extract"
+     "url": "https://www.nccih.nih.gov/health/grape-seed-extract",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -13340,7 +13371,8 @@ window.NG_DATA = {
      "en": "Concentrated extracts contain caffeine unless decaffeinated; rare liver injury reported with extract pills.",
      "ar": "تحتوي المستخلصات المركزة على الكافيين ما لم تكن منزوعة الكافيين؛ وسُجّلت إصابات كبدية نادرة مع كبسولات المستخلص.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/green-tea"
+     "url": "https://www.nccih.nih.gov/health/green-tea",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -13391,7 +13423,8 @@ window.NG_DATA = {
      "en": "Interacts with digoxin and blood-pressure medicines; use only under cardiologist supervision.",
      "ar": "يتداخل مع الديجوكسين وأدوية الضغط؛ لا يُستخدم إلا بإشراف طبيب قلب.",
      "sev": "high",
-     "url": "https://www.nccih.nih.gov/health/hawthorn"
+     "url": "https://www.nccih.nih.gov/health/hawthorn",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -13532,7 +13565,8 @@ window.NG_DATA = {
      "en": "Avoid with alcohol and with medicines that can injure the liver; the ODS safety notice links kava to severe hepatotoxicity.",
      "ar": "تُتجنب مع الكحول والأدوية التي قد تضر الكبد؛ ويربط تنبيه السلامة الصادر عن مكتب المكملات الغذائية الكافا بتسمم كبدي شديد.",
      "sev": "high",
-     "url": "https://www.nccih.nih.gov/health/kava"
+     "url": "https://www.nccih.nih.gov/health/kava",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -13636,7 +13670,8 @@ window.NG_DATA = {
      "en": "Glycyrrhizin can raise blood pressure and lower potassium; caution with antihypertensives, diuretics and digoxin.",
      "ar": "قد يرفع الغليسيريزين ضغط الدم ويخفض البوتاسيوم؛ يُحذر مع أدوية الضغط والمدرات والديجوكسين.",
      "sev": "high",
-     "url": "https://www.nccih.nih.gov/health/licorice-root"
+     "url": "https://www.nccih.nih.gov/health/licorice-root",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -13912,7 +13947,8 @@ window.NG_DATA = {
      "en": "Laboratory studies suggest CYP3A4 inhibition, but human evidence is limited; check with a pharmacist for narrow-therapeutic-index drugs.",
      "ar": "تشير الدراسات المخبرية إلى تثبيط CYP3A4، لكن الأدلة البشرية محدودة؛ راجع الصيدلي للأدوية ضيقة المجال العلاجي.",
      "sev": "info",
-     "url": "https://www.nccih.nih.gov/health/pomegranate"
+     "url": "https://www.nccih.nih.gov/health/pomegranate",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -13964,7 +14000,8 @@ window.NG_DATA = {
      "en": "Caution with anticoagulants and in hormone-sensitive conditions.",
      "ar": "يُحذر مع مضادات التخثر وفي الحالات الحساسة للهرمونات.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/red-clover"
+     "url": "https://www.nccih.nih.gov/health/red-clover",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -14152,7 +14189,8 @@ window.NG_DATA = {
      "en": "Consult the treating oncologist before concentrated isoflavone supplements in hormone-receptor-positive breast cancer.",
      "ar": "استشر طبيب الأورام قبل مكملات الأيزوفلافون المركزة في سرطان الثدي الإيجابي لمستقبلات الهرمون.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/soy"
+     "url": "https://www.nccih.nih.gov/health/soy",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -14204,13 +14242,15 @@ window.NG_DATA = {
      "en": "Strong CYP3A4 and P-glycoprotein induction lowers levels of combined oral contraceptives, anticoagulants, transplant immunosuppressants and some HIV medicines; efficacy can be lost.",
      "ar": "يؤدي تحريض إنزيم CYP3A4 والبروتين P-glycoprotein بقوة إلى خفض مستويات حبوب منع الحمل المركبة ومضادات التخثر ومثبطات المناعة المستخدمة في الزراعة وبعض أدوية فيروس نقص المناعة؛ وقد تُفقد الفعالية.",
      "sev": "high",
-     "url": "https://www.nccih.nih.gov/health/st-johns-wort"
+     "url": "https://www.nccih.nih.gov/health/st-johns-wort",
+     "src": "nccih-index"
     },
     {
      "en": "Serotonergic antidepressants (SSRIs, SNRIs, triptans) can precipitate serotonin syndrome.",
      "ar": "قد تسبب مضادات الاكتئاب السيروتونينية (SSRIs وSNRIs والتريبتانات) متلازمة السيروتونين.",
      "sev": "high",
-     "url": "https://www.nccih.nih.gov/health/st-johns-wort"
+     "url": "https://www.nccih.nih.gov/health/st-johns-wort",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -14317,13 +14357,15 @@ window.NG_DATA = {
      "en": "High-dose curcumin extracts may add to the effect of anticoagulants and antiplatelet drugs.",
      "ar": "قد تضيف مستخلصات الكركمين عالية الجرعة إلى تأثير مضادات التخثر ومضادات الصفائح.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/turmeric"
+     "url": "https://www.nccih.nih.gov/health/turmeric",
+     "src": "nccih-index"
     },
     {
      "en": "Rare liver injury has been reported with concentrated extracts; avoid combining with other hepatotoxic products.",
      "ar": "سُجّلت إصابات كبدية نادرة مع المستخلصات المركزة؛ تُتجنب المشاركة مع منتجات أخرى سامة للكبد.",
      "sev": "moderate",
-     "url": "https://www.nccih.nih.gov/health/turmeric"
+     "url": "https://www.nccih.nih.gov/health/turmeric",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,
@@ -14376,7 +14418,8 @@ window.NG_DATA = {
      "en": "Case reports describe dangerous rises in blood pressure and heart rate; the cited page gives no drug-by-drug detail.",
      "ar": "تصف تقارير حالات ارتفاعاً خطيراً في ضغط الدم ونبض القلب؛ ولا تقدم الصفحة المستشهد بها تفصيلاً لكل دواء على حدة.",
      "sev": "high",
-     "url": "https://www.nccih.nih.gov/health/yohimbe"
+     "url": "https://www.nccih.nih.gov/health/yohimbe",
+     "src": "nccih-index"
     }
    ],
    "deficiency": null,

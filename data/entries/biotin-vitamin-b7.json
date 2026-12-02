@@ -1,0 +1,270 @@
+{
+ "category": "Vitamin",
+ "name": {
+  "en": "Biotin (Vitamin B7)",
+  "ar": "البيوتين (فيتامين ب7)"
+ },
+ "aliases": [
+  "B7",
+  "Vitamin H",
+  "بيوتين"
+ ],
+ "classification": {
+  "en": "Water-soluble vitamin",
+  "ar": "فيتامين ذائب في الماء"
+ },
+ "role": {
+  "en": "Coenzyme for carboxylase enzymes in fatty acid, glucose, and amino acid metabolism; deficiency (rare) causes hair thinning and skin rash.",
+  "ar": "مرافق إنزيمي لأيض الدهون والكربوهيدرات والأحماض الأمينية؛ ونقصه (النادر) يسبب تساقط الشعر والتهابات جلدية."
+ },
+ "foods": {
+  "en": "Cooked eggs (yolk), salmon, liver, nuts, seeds, sweet potatoes.",
+  "ar": "صفار البيض المطبوخ، السلمون، المكسرات، البذور، البطاطا الحلوة."
+ },
+ "enhance": null,
+ "inhibit": {
+  "en": "Long-term raw egg-white intake (avidin) blocks biotin absorption.",
+  "ar": "يؤدي تناول بياض البيض النيئ لفترات طويلة (الأفيدين، avidin) إلى منع امتصاص البيوتين."
+ },
+ "drugs": [
+  {
+   "en": "Anticonvulsants such as carbamazepine and phenytoin can lower biotin status.",
+   "ar": "قد تخفض مضادات الاختلاج (anticonvulsants) مثل الكاربامازيبين والفينيتوين مستوى البيوتين.",
+   "sev": "moderate",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional"
+  },
+  {
+   "en": "High-dose biotin interferes with streptavidin–biotin immunoassays, causing falsely low troponin and skewed thyroid results.",
+   "ar": "تتداخل جرعات البيوتين العالية مع المقايسات المناعية (immunoassays) وتعطي تروبونين منخفضاً زوراً ونتائج درقية مضطربة.",
+   "sev": "high",
+   "src": "ods-prof",
+   "url": "https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional"
+  }
+ ],
+ "deficiency": {
+  "en": "Rare: hair loss, scaly rash, conjunctivitis and neurological symptoms.",
+  "ar": "نادر: تساقط الشعر وطفح متقشر والتهاب الملتحمة وأعراض عصبية."
+ },
+ "excess": {
+  "en": "No UL; no toxicity reported.",
+  "ar": "لا يوجد حد أعلى، ولم تُسجّل حالات تسمم."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Biotin (Vitamin B7) — NIH ODS consumer fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Biotin-Consumer",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Biotin (Vitamin B7) — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17",
+ "rda": {
+  "en": "30 mcg (AI)",
+  "ar": "30 مكغ (مدخول كافٍ)"
+ },
+ "ul": {
+  "en": "Not established",
+  "ar": "غير محدد"
+ },
+ "dri": {
+  "headers": {
+   "age": {
+    "en": "Age",
+    "ar": "العمر"
+   },
+   "male": {
+    "en": "Male",
+    "ar": "الذكور"
+   },
+   "female": {
+    "en": "Female",
+    "ar": "الإناث"
+   },
+   "pregnancy": {
+    "en": "Pregnancy",
+    "ar": "الحمل"
+   },
+   "lactation": {
+    "en": "Lactation",
+    "ar": "الإرضاع"
+   }
+  },
+  "rows": [
+   {
+    "age": {
+     "en": "Birth to 6 months",
+     "ar": "من الولادة إلى 6 أشهر"
+    },
+    "male": {
+     "en": "5 mcg",
+     "ar": "5 مكغ"
+    },
+    "female": {
+     "en": "5 mcg",
+     "ar": "5 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "7–12 months",
+     "ar": "7–12 أشهر"
+    },
+    "male": {
+     "en": "6 mcg",
+     "ar": "6 مكغ"
+    },
+    "female": {
+     "en": "6 mcg",
+     "ar": "6 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "1–3 years",
+     "ar": "1–3 سنوات"
+    },
+    "male": {
+     "en": "8 mcg",
+     "ar": "8 مكغ"
+    },
+    "female": {
+     "en": "8 mcg",
+     "ar": "8 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "4–8 years",
+     "ar": "4–8 سنوات"
+    },
+    "male": {
+     "en": "12 mcg",
+     "ar": "12 مكغ"
+    },
+    "female": {
+     "en": "12 mcg",
+     "ar": "12 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "9–13 years",
+     "ar": "9–13 سنة"
+    },
+    "male": {
+     "en": "20 mcg",
+     "ar": "20 مكغ"
+    },
+    "female": {
+     "en": "20 mcg",
+     "ar": "20 مكغ"
+    },
+    "pregnancy": {
+     "en": "",
+     "ar": "—"
+    },
+    "lactation": {
+     "en": "",
+     "ar": "—"
+    }
+   },
+   {
+    "age": {
+     "en": "14–18 years",
+     "ar": "14–18 سنة"
+    },
+    "male": {
+     "en": "25 mcg",
+     "ar": "25 مكغ"
+    },
+    "female": {
+     "en": "25 mcg",
+     "ar": "25 مكغ"
+    },
+    "pregnancy": {
+     "en": "30 mcg",
+     "ar": "30 مكغ"
+    },
+    "lactation": {
+     "en": "35 mcg",
+     "ar": "35 مكغ"
+    }
+   },
+   {
+    "age": {
+     "en": "19+ years",
+     "ar": "19 سنة فأكثر"
+    },
+    "male": {
+     "en": "30 mcg",
+     "ar": "30 مكغ"
+    },
+    "female": {
+     "en": "30 mcg",
+     "ar": "30 مكغ"
+    },
+    "pregnancy": {
+     "en": "30 mcg",
+     "ar": "30 مكغ"
+    },
+    "lactation": {
+     "en": "35 mcg",
+     "ar": "35 مكغ"
+    }
+   }
+  ],
+  "source": {
+   "label": "Biotin (Vitamin B7) — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/Biotin-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  "note": {
+   "en": "Values for every life stage as published by the National Academies and reproduced by NIH ODS. An asterisk (*) marks an Adequate Intake (AI); values without one are RDAs. Pregnancy and lactation columns are shown only where the source reports them.",
+   "ar": "قيم جميع مراحل العمر كما نشرتها الأكاديميات الوطنية وأعاد مكتب المكملات الغذائية نشرها. وتشير العلامة (*) إلى المدخول الكافي (AI)، أما القيم بلا علامة فهي المدخول الموصى به (RDA). وتظهر أعمدة الحمل والإرضاع فقط حيث يوردها المصدر."
+  }
+ },
+ "ulTable": null
+}

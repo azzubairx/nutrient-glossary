@@ -1,0 +1,44 @@
+{
+ "category": "Topic",
+ "name": {
+  "en": "Botanical dietary supplements — overview",
+  "ar": "المكملات النباتية والأعشاب — نظرة عامة"
+ },
+ "aliases": [],
+ "classification": {
+  "en": "Reference topic",
+  "ar": "موضوع مرجعي"
+ },
+ "role": {
+  "en": "Explains how herbal supplements are standardized, regulated, and evaluated for safety and drug interactions.",
+  "ar": "يشرح كيفية معايرة المكملات العشبية وتنظيمها وتقييم سلامتها وتداخلاتها الدوائية."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": null,
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Botanical dietary supplements — overview — NIH ODS consumer fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/BotanicalBackground-Consumer",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  },
+  {
+   "label": "Botanical dietary supplements — overview — NIH ODS professional fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/BotanicalBackground-HealthProfessional",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

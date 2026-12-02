@@ -1,0 +1,44 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Thunder god vine",
+  "ar": "كرمة إله الرعد"
+ },
+ "aliases": [
+  "Tripterygium wilfordii"
+ ],
+ "latin": "",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied for rheumatoid arthritis.",
+  "ar": "تُدرس لالتهاب المفاصل الروماتويدي."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "HIGH TOXICITY RISK: Can cause severe GI, kidney, bone-density, and fertility side effects unless medically purified.",
+  "ar": "خطورة سمية عالية: قد تسبب أضراراً شديدة في الجهاز الهضمي والكلى وكثافة العظام والخصوبة، ما لم تُحضَّر طبياً بشكل منقّى."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Thunder god vine — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/thunder-god-vine",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

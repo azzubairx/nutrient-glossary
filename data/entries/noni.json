@@ -1,0 +1,44 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Noni",
+  "ar": "النوني"
+ },
+ "aliases": [
+  "نوني"
+ ],
+ "latin": "Morinda citrifolia",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Polynesian fruit promoted for general wellness.",
+  "ar": "فاكهة استوائية تُروج للصحة العامة."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "High potassium content (danger in kidney disease); rare reports of liver toxicity.",
+  "ar": "غني بالبوتاسيوم (خطر على مرضى الكلى)، مع تقارير نادرة لإصابة الكبد."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Noni — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/noni",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

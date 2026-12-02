@@ -1,0 +1,52 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Bee pollen",
+  "ar": "حبوب لقاح النحل"
+ },
+ "aliases": [
+  "لقاح النحل"
+ ],
+ "latin": "",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Nutrient-dense bee product promoted for energy/allergies.",
+  "ar": "منتج نحلي يُروج له للطاقة."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "May interact with warfarin; can cause anaphylaxis in pollen- or bee-allergic people.",
+   "ar": "قد يتداخل مع الوارفارين؛ وقد يسبب صدمة تحسسية لمن يتحسس من حبوب اللقاح أو النحل.",
+   "sev": "high",
+   "url": "https://medlineplus.gov/druginfo/herb_All.html",
+   "src": "medlineplus-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Can trigger severe allergic reactions (anaphylaxis) in pollen/bee-allergic individuals; may interact with warfarin. Linked to the MedlinePlus A–Z herbs index because no standalone monograph is published.",
+  "ar": "قد يسبب حساسية شديدة لمن يتحسس من حبوب اللقاح أو لسعات النحل. الرابط يفتح فهرس الأعشاب في MedlinePlus لعدم توفر صفحة مستقلة."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Bee pollen — MedlinePlus herb index",
+   "url": "https://medlineplus.gov/druginfo/herb_All.html",
+   "accessed": "2026-11-17",
+   "publisher": "MedlinePlus"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

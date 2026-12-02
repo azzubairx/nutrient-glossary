@@ -1,0 +1,45 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Echinacea",
+  "ar": "الإكيناسيا (القنفذية)"
+ },
+ "aliases": [
+  "Echinacea purpurea",
+  "إكيناسيا"
+ ],
+ "latin": "Echinacea purpurea",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Widely used for common cold prevention/duration (study results are mixed).",
+  "ar": "تُستخدم على نطاق واسع لنزلات البرد، مع نتائج دراسات متباينة."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "Caution in autoimmune conditions or ragweed allergies.",
+  "ar": "يُحذر استخدامها مع أمراض المناعة الذاتية أو حساسية حبوب اللقاح."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Echinacea — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/echinacea",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

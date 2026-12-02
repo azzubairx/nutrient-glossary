@@ -1,0 +1,53 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Goldenseal",
+  "ar": "خاتم الذهب"
+ },
+ "aliases": [
+  "Hydrastis canadensis",
+  "Berberine"
+ ],
+ "latin": "Hydrastis canadensis",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Contains berberine; traditionally used for mucosal/GI support.",
+  "ar": "يحوي البربارين، ويُستخدم تقليدياً لدعم الأغشية المخاطية والجهاز الهضمي."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Inhibits CYP2D6 and CYP3A4, potentially raising levels of many prescription medicines.",
+   "ar": "يثبط إنزيمي CYP2D6 وCYP3A4، وقد يرفع مستويات أدوية موصوفة كثيرة.",
+   "sev": "high",
+   "url": "https://www.nccih.nih.gov/health/goldenseal",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Inhibits CYP2D6 & CYP3A4 liver enzymes, altering blood levels of many prescription drugs.",
+  "ar": "يثبط إنزيمات الكبد CYP وقد يغير مستويات أدوية عديدة."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Goldenseal — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/goldenseal",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

@@ -1,0 +1,44 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Hoodia",
+  "ar": "الهوديا"
+ },
+ "aliases": [
+  "هوديا"
+ ],
+ "latin": "",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Promoted for appetite suppression without reliable human clinical evidence.",
+  "ar": "يُروج له لسد الشهية دون أدلة سريرية كافية."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "Little reliable evidence for appetite suppression; long-term safety is unknown and some marketed products have been found adulterated.",
+  "ar": "لا دليل موثوق على كبح الشهية، وسلامته على المدى الطويل غير معروفة، وقد وُجدت بعض المنتجات المباعة مغشوشة."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Hoodia — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/hoodia",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

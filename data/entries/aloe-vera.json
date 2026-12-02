@@ -1,0 +1,53 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Aloe vera",
+  "ar": "الألوفيرا (الصبار)"
+ },
+ "aliases": [
+  "صبار",
+  "ألوفيرا"
+ ],
+ "latin": "Aloe vera, Aloe barbadensis",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Topical gel soothes mild burns/skin; oral aloe latex is a harsh stimulant laxative.",
+  "ar": "الجل الموضعي يهدئ الحروق الخفيفة؛ أما خلاصة الصبار الفموية فملين قوي قد يضر."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Oral whole-leaf extract can cause electrolyte loss; caution with diuretics and digoxin.",
+   "ar": "قد يسبب مستخلص الورقة الكاملة الفموي فقدان أملاح؛ يُحذر مع المدرات والديجوكسين.",
+   "sev": "moderate",
+   "url": "https://www.nccih.nih.gov/health/aloe-vera",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "Oral non-decolorized whole-leaf aloe extract carries safety warnings (cramps, electrolyte loss).",
+  "ar": "تجنب المستخلص الفموي غير المنقى لما يسببه من تقلصات وإسهال وفقدان أملاح."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Aloe vera — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/aloe-vera",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

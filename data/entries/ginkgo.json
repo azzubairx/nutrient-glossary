@@ -1,0 +1,53 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Ginkgo",
+  "ar": "الجنكة بيلوبا"
+ },
+ "aliases": [
+  "Ginkgo biloba",
+  "جنكة"
+ ],
+ "latin": "Ginkgo biloba",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Leaf extract studied for peripheral circulation and cognitive support.",
+  "ar": "مستخلص يُدرس لدعم الدورة الدموية الطرفية والذاكرة."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [
+  {
+   "en": "Anticoagulants and antiplatelet drugs (warfarin, aspirin, clopidogrel) may increase bleeding risk.",
+   "ar": "قد تزيد مضادات التخثر ومضادات الصفائح (الوارفارين والأسبرين والكلوبيدوغريل) خطر النزيف.",
+   "sev": "high",
+   "url": "https://www.nccih.nih.gov/health/ginkgo",
+   "src": "nccih-index"
+  }
+ ],
+ "deficiency": null,
+ "excess": {
+  "en": "May increase bleeding risk with anticoagulants/antiplatelets (warfarin, aspirin). Never consume raw/roasted ginkgo seeds (toxic).",
+  "ar": "قد يزيد خطر النزيف مع مميعات الدم (الوارفارين والأسبرين). البذور النيئة سامة."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Ginkgo — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/ginkgo",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

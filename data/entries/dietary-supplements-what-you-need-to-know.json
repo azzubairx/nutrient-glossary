@@ -1,0 +1,38 @@
+{
+ "category": "Topic",
+ "name": {
+  "en": "Dietary supplements: what you need to know",
+  "ar": "المكملات الغذائية: ما تحتاج معرفته"
+ },
+ "aliases": [],
+ "classification": {
+  "en": "Reference topic",
+  "ar": "موضوع مرجعي"
+ },
+ "role": {
+  "en": "Consumer primer on reading Supplement Facts labels, spotting quality seals, and discussing supplements with doctors.",
+  "ar": "دليل تمهيدي لقراءة ملصق الحقائق التغذوية، والتعرّف على شهادات الجودة، ومناقشة المكملات مع الطبيب."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": null,
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Dietary supplements: what you need to know — NIH ODS consumer fact sheet",
+   "url": "https://ods.od.nih.gov/factsheets/WYNTK-Consumer",
+   "accessed": "2026-11-17",
+   "publisher": "NIH ODS"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}

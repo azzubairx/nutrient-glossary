@@ -1,0 +1,45 @@
+{
+ "category": "Herb",
+ "name": {
+  "en": "Cranberry",
+  "ar": "التوت البري (الكرانبيري)"
+ },
+ "aliases": [
+  "Vaccinium macrocarpon",
+  "كرانبيري"
+ ],
+ "latin": "Vaccinium macrocarpon",
+ "classification": {
+  "en": "Botanical dietary supplement",
+  "ar": "مكمل غذائي نباتي"
+ },
+ "role": {
+  "en": "Studied for reducing recurrent urinary tract infections (UTIs) in women.",
+  "ar": "يُدرس للوقاية من تكرار التهابات المسالك البولية."
+ },
+ "rda": null,
+ "ul": null,
+ "dri": null,
+ "ulTable": null,
+ "foods": null,
+ "enhance": null,
+ "inhibit": null,
+ "drugs": [],
+ "deficiency": null,
+ "excess": {
+  "en": "Helps prevent bacterial adhesion rather than treating an active UTI. High intakes may raise urinary oxalate.",
+  "ar": "يفيد في منع التصاق البكتيريا، لا في علاج الالتهاب النشط الذي يحتاج مضاداً حيوياً. والإفراط قد يرفع أوكسالات البول."
+ },
+ "conflicts": [],
+ "unverified": [],
+ "sources": [
+  {
+   "label": "Cranberry — NIH NCCIH herb page",
+   "url": "https://www.nccih.nih.gov/health/cranberry",
+   "accessed": "2026-11-17",
+   "publisher": "NIH NCCIH"
+  }
+ ],
+ "verified": "2026-11-17",
+ "nextReview": "2027-11-17"
+}
